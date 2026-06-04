@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="FeeManagementModelStoreContainer" CdmEntityContainer="FeeManagementEntities1">
+    <EntitySetMapping Name="StudentTbls">
+      <EntityTypeMapping TypeName="FeeManagementModel.StudentTbl">
+        <MappingFragment StoreEntitySet="StudentTbl">
+          <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+          <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Gender" ColumnName="Gender" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="DOB" ColumnName="DOB" />
+          <ScalarProperty Name="Batch" ColumnName="Batch" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="CreateDate" ColumnName="CreateDate" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="ImagePath" ColumnName="ImagePath" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="ProgramName" ColumnName="ProgramName" />
+          <ScalarProperty Name="Semester" ColumnName="Semester" />
+          <ScalarProperty Name="FirstLogin" ColumnName="FirstLogin" />
+          <ScalarProperty Name="DomicileStatus" ColumnName="DomicileStatus" />
+          <ScalarProperty Name="Branch" ColumnName="Branch" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tblAdmissionSystemPersonalDetails">
+      <EntityTypeMapping TypeName="FeeManagementModel.tblAdmissionSystemPersonalDetail">
+        <MappingFragment StoreEntitySet="tblAdmissionSystemPersonalDetails">
+          <ScalarProperty Name="ApplicantID" ColumnName="ApplicantID" />
+          <ScalarProperty Name="Program" ColumnName="Program" />
+          <ScalarProperty Name="Branch" ColumnName="Branch" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="StuName" ColumnName="StuName" />
+          <ScalarProperty Name="DateOfBirth" ColumnName="DateOfBirth" />
+          <ScalarProperty Name="Gender" ColumnName="Gender" />
+          <ScalarProperty Name="BloodGroup" ColumnName="BloodGroup" />
+          <ScalarProperty Name="AadhaarNumber" ColumnName="AadhaarNumber" />
+          <ScalarProperty Name="MobileNumber" ColumnName="MobileNumber" />
+          <ScalarProperty Name="AlternateContact" ColumnName="AlternateContact" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="ParentName" ColumnName="ParentName" />
+          <ScalarProperty Name="ParentEmail" ColumnName="ParentEmail" />
+          <ScalarProperty Name="ParentMobile" ColumnName="ParentMobile" />
+          <ScalarProperty Name="SourceType" ColumnName="SourceType" />
+          <ScalarProperty Name="OtherSource" ColumnName="OtherSource" />
+          <ScalarProperty Name="RegMode" ColumnName="RegMode" />
+          <ScalarProperty Name="RegDate" ColumnName="RegDate" />
+          <ScalarProperty Name="RegIP" ColumnName="RegIP" />
+          <ScalarProperty Name="RegAmount" ColumnName="RegAmount" />
+          <ScalarProperty Name="Appno" ColumnName="Appno" />
+          <ScalarProperty Name="TransactionNumber" ColumnName="TransactionNumber" />
+          <ScalarProperty Name="TransactionDate" ColumnName="TransactionDate" />
+          <ScalarProperty Name="TransactionAmount" ColumnName="TransactionAmount" />
+          <ScalarProperty Name="IsAgreed" ColumnName="IsAgreed" />
+          <ScalarProperty Name="UserId" ColumnName="UserId" />
+          <ScalarProperty Name="IsLateralEntry" ColumnName="IsLateralEntry" />
+          <ScalarProperty Name="PaidStatus" ColumnName="PaidStatus" />
+          <ScalarProperty Name="WhatsAppNumber" ColumnName="WhatsAppNumber" />
+          <ScalarProperty Name="Category" ColumnName="Category" />
+          <ScalarProperty Name="DomicileStatus" ColumnName="DomicileStatus" />
+          <ScalarProperty Name="WhyJoin" ColumnName="WhyJoin" />
+          <ScalarProperty Name="EntranceTestName" ColumnName="EntranceTestName" />
+          <ScalarProperty Name="AdmitCardNo" ColumnName="AdmitCardNo" />
+          <ScalarProperty Name="TestScore" ColumnName="TestScore" />
+          <ScalarProperty Name="ImagePath" ColumnName="ImagePath" />
+          <ScalarProperty Name="WhyDoYouWantToPursue" ColumnName="WhyDoYouWantToPursue" />
+          <ScalarProperty Name="ProgramType" ColumnName="ProgramType" />
+          <ScalarProperty Name="Campus" ColumnName="Campus" />
+          <ScalarProperty Name="UTMSource" ColumnName="UTMSource" />
+          <ScalarProperty Name="UTMMedium" ColumnName="UTMMedium" />
+          <ScalarProperty Name="UTMCampaign" ColumnName="UTMCampaign" />
+          <ScalarProperty Name="UTMTerm" ColumnName="UTMTerm" />
+          <ScalarProperty Name="UTMContent" ColumnName="UTMContent" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tblCBPHostelFeeCollections">
+      <EntityTypeMapping TypeName="FeeManagementModel.tblCBPHostelFeeCollection">
+        <MappingFragment StoreEntitySet="tblCBPHostelFeeCollection">
+          <ScalarProperty Name="TrID" ColumnName="TrID" />
+          <ScalarProperty Name="Enrolno" ColumnName="Enrolno" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="HostelType" ColumnName="HostelType" />
+          <ScalarProperty Name="Semester" ColumnName="Semester" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="PaymentDate" ColumnName="PaymentDate" />
+          <ScalarProperty Name="IPAddress" ColumnName="IPAddress" />
+          <ScalarProperty Name="OrderNo" ColumnName="OrderNo" />
+          <ScalarProperty Name="Period" ColumnName="Period" />
+          <ScalarProperty Name="sno" ColumnName="sno" />
+          <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+          <ScalarProperty Name="RoomNo" ColumnName="RoomNo" />
+          <ScalarProperty Name="Hostel" ColumnName="Hostel" />
+          <ScalarProperty Name="AllocationDate" ColumnName="AllocationDate" />
+          <ScalarProperty Name="PdfUrl" ColumnName="PdfUrl" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tblCBPMessFeeCollections">
+      <EntityTypeMapping TypeName="FeeManagementModel.tblCBPMessFeeCollection">
+        <MappingFragment StoreEntitySet="tblCBPMessFeeCollection">
+          <ScalarProperty Name="TrID" ColumnName="TrID" />
+          <ScalarProperty Name="Enrolno" ColumnName="Enrolno" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="MessRoom" ColumnName="MessRoom" />
+          <ScalarProperty Name="Semester" ColumnName="Semester" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="IPAddress" ColumnName="IPAddress" />
+          <ScalarProperty Name="Period" ColumnName="Period" />
+          <ScalarProperty Name="sno" ColumnName="sno" />
+          <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+          <ScalarProperty Name="AllocationDate" ColumnName="AllocationDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tblCBPTransportFeeCollections">
+      <EntityTypeMapping TypeName="FeeManagementModel.tblCBPTransportFeeCollection">
+        <MappingFragment StoreEntitySet="tblCBPTransportFeeCollection">
+          <ScalarProperty Name="sno" ColumnName="sno" />
+          <ScalarProperty Name="TrID" ColumnName="TrID" />
+          <ScalarProperty Name="Enrolno" ColumnName="Enrolno" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="RouteName" ColumnName="RouteName" />
+          <ScalarProperty Name="BoardingPoint" ColumnName="BoardingPoint" />
+          <ScalarProperty Name="Semester" ColumnName="Semester" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="OrderNo" ColumnName="OrderNo" />
+          <ScalarProperty Name="PaymentDate" ColumnName="PaymentDate" />
+          <ScalarProperty Name="TrStatus" ColumnName="TrStatus" />
+          <ScalarProperty Name="TrDate" ColumnName="TrDate" />
+          <ScalarProperty Name="TrNumber" ColumnName="TrNumber" />
+          <ScalarProperty Name="TrOrderNo" ColumnName="TrOrderNo" />
+          <ScalarProperty Name="TrCategory" ColumnName="TrCategory" />
+          <ScalarProperty Name="TrAmount" ColumnName="TrAmount" />
+          <ScalarProperty Name="Period" ColumnName="Period" />
+          <ScalarProperty Name="Mode" ColumnName="Mode" />
+          <ScalarProperty Name="QRCode" ColumnName="QRCode" />
+          <ScalarProperty Name="StartDate" ColumnName="StartDate" />
+          <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+          <ScalarProperty Name="FromDate" ColumnName="FromDate" />
+          <ScalarProperty Name="ToDate" ColumnName="ToDate" />
+          <ScalarProperty Name="DependentStudent" ColumnName="DependentStudent" />
+          <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tblCBPTrasnportBoardingPoints">
+      <EntityTypeMapping TypeName="FeeManagementModel.tblCBPTrasnportBoardingPoint">
+        <MappingFragment StoreEntitySet="tblCBPTrasnportBoardingPoints">
+          <ScalarProperty Name="RouteNo" ColumnName="RouteNo" />
+          <ScalarProperty Name="BoardPoint" ColumnName="BoardPoint" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="BoardPointStatus" ColumnName="BoardPointStatus" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="RouteOrder" ColumnName="RouteOrder" />
+          <ScalarProperty Name="TransportFee" ColumnName="TransportFee" />
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tblCBPTrasnportRouteMasters">
+      <EntityTypeMapping TypeName="FeeManagementModel.tblCBPTrasnportRouteMaster">
+        <MappingFragment StoreEntitySet="tblCBPTrasnportRouteMaster">
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="RouteNo" ColumnName="RouteNo" />
+          <ScalarProperty Name="RouteName" ColumnName="RouteName" />
+          <ScalarProperty Name="RouteDesc" ColumnName="RouteDesc" />
+          <ScalarProperty Name="RouteStartTime" ColumnName="RouteStartTime" />
+          <ScalarProperty Name="RouteFee" ColumnName="RouteFee" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+          <ScalarProperty Name="RouteStatus" ColumnName="RouteStatus" />
+          <ScalarProperty Name="routeorder" ColumnName="routeorder" />
+          <ScalarProperty Name="TotalSeats" ColumnName="TotalSeats" />
+          <ScalarProperty Name="AvailableSeats" ColumnName="AvailableSeats" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TblFeeDetails">
+      <EntityTypeMapping TypeName="FeeManagementModel.TblFeeDetail">
+        <MappingFragment StoreEntitySet="TblFeeDetails">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="USERID" ColumnName="USERID" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+          <ScalarProperty Name="ProgramName" ColumnName="ProgramName" />
+          <ScalarProperty Name="FeeParticular" ColumnName="FeeParticular" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="Paid" ColumnName="Paid" />
+          <ScalarProperty Name="TransactionOrder" ColumnName="TransactionOrder" />
+          <ScalarProperty Name="TransactionDate" ColumnName="TransactionDate" />
+          <ScalarProperty Name="TransactionAmount" ColumnName="TransactionAmount" />
+          <ScalarProperty Name="OrderNo" ColumnName="OrderNo" />
+          <ScalarProperty Name="Category" ColumnName="Category" />
+          <ScalarProperty Name="TransactionStatus" ColumnName="TransactionStatus" />
+          <ScalarProperty Name="DateCreated" ColumnName="DateCreated" />
+          <ScalarProperty Name="CurrentSemester" ColumnName="CurrentSemester" />
+          <ScalarProperty Name="TotalAmount" ColumnName="TotalAmount" />
+          <ScalarProperty Name="RoomType" ColumnName="RoomType" />
+          <ScalarProperty Name="NoOfPapers" ColumnName="NoOfPapers" />
+          <ScalarProperty Name="Semester" ColumnName="Semester" />
+          <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="DueAmount" ColumnName="DueAmount" />
+          <ScalarProperty Name="Duration" ColumnName="Duration" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TblHostelHistories">
+      <EntityTypeMapping TypeName="FeeManagementModel.TblHostelHistory">
+        <MappingFragment StoreEntitySet="TblHostelHistory">
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+          <ScalarProperty Name="HostelName" ColumnName="HostelName" />
+          <ScalarProperty Name="RoomNo" ColumnName="RoomNo" />
+          <ScalarProperty Name="VacatedDate" ColumnName="VacatedDate" />
+          <ScalarProperty Name="AllocationDate" ColumnName="AllocationDate" />
+          <ScalarProperty Name="VacatedBy" ColumnName="VacatedBy" />
+          <ScalarProperty Name="OldPdfUrl" ColumnName="OldPdfUrl" />
+          <ScalarProperty Name="Ip" ColumnName="Ip" />
+          <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+          <ScalarProperty Name="Reason" ColumnName="Reason" />
+          <ScalarProperty Name="Semester" ColumnName="Semester" />
+          <ScalarProperty Name="PublicIp" ColumnName="PublicIp" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TblLogins">
+      <EntityTypeMapping TypeName="FeeManagementModel.TblLogin">
+        <MappingFragment StoreEntitySet="TblLogin">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="EmployeeId" ColumnName="EmployeeId" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Role" ColumnName="Role" />
+          <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="University" ColumnName="University" />
+          <ScalarProperty Name="Salt" ColumnName="Salt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tblStudentSemesterFeeMasters">
+      <EntityTypeMapping TypeName="FeeManagementModel.tblStudentSemesterFeeMaster">
+        <MappingFragment StoreEntitySet="tblStudentSemesterFeeMaster">
+          <ScalarProperty Name="Sno" ColumnName="Sno" />
+          <ScalarProperty Name="Enroll" ColumnName="Enroll" />
+          <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+          <ScalarProperty Name="Semester" ColumnName="Semester" />
+          <ScalarProperty Name="Amount" ColumnName="Amount" />
+          <ScalarProperty Name="ScholarshipAmount" ColumnName="ScholarshipAmount" />
+          <ScalarProperty Name="ScholarshipReason" ColumnName="ScholarshipReason" />
+          <ScalarProperty Name="DueAmount" ColumnName="DueAmount" />
+          <ScalarProperty Name="PaidType" ColumnName="PaidType" />
+          <ScalarProperty Name="PaidAmount" ColumnName="PaidAmount" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

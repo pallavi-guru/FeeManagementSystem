@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="collegeModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="MessChangeRequest">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="EnrollmentNo" Type="varchar" MaxLength="50" />
+    <Property Name="Name" Type="varchar" MaxLength="100" />
+    <Property Name="NewMess" Type="int" />
+    <Property Name="Reason" Type="varchar" MaxLength="500" />
+    <Property Name="RequestDate" Type="datetime" />
+    <Property Name="Status" Type="varchar" MaxLength="20" />
+    <Property Name="ApprovedBy" Type="varchar" MaxLength="100" />
+    <Property Name="ApprovedDate" Type="datetime" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'college.dbo.messreport' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="messreport">
+    <Key>
+      <PropertyRef Name="EnrollmentNo" />
+      <PropertyRef Name="MealDate" />
+    </Key>
+    <Property Name="EnrollmentNo" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="Name" Type="varchar" MaxLength="100" />
+    <Property Name="MealDate" Type="date" Nullable="false" />
+    <Property Name="Breakfast" Type="bit" />
+    <Property Name="Lunch" Type="bit" />
+    <Property Name="Dinner" Type="bit" />
+    <Property Name="Snacks" Type="bit" />
+    <Property Name="MessType" Type="int" />
+    <Property Name="Semester" Type="int" />
+  </EntityType>
+  <EntityContainer Name="collegeModelStoreContainer">
+    <EntitySet Name="MessChangeRequest" EntityType="Self.MessChangeRequest" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="messreport" EntityType="Self.messreport" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+[messreport].[EnrollmentNo] AS [EnrollmentNo], 
+[messreport].[Name] AS [Name], 
+[messreport].[MealDate] AS [MealDate], 
+[messreport].[Breakfast] AS [Breakfast], 
+[messreport].[Lunch] AS [Lunch], 
+[messreport].[Dinner] AS [Dinner], 
+[messreport].[Snacks] AS [Snacks], 
+[messreport].[MessType] AS [MessType], 
+[messreport].[Semester] AS [Semester]
+FROM [dbo].[messreport] AS [messreport]</DefiningQuery>
+    </EntitySet>
+  </EntityContainer>
+</Schema>

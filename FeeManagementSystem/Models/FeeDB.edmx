@@ -1,0 +1,819 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="FeeManagementModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="StudentTbl">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="AppNo" Type="varchar" MaxLength="50" />
+          <Property Name="EnrollmentNo" Type="varchar" MaxLength="50" />
+          <Property Name="Name" Type="varchar" MaxLength="100" />
+          <Property Name="Gender" Type="varchar" MaxLength="10" />
+          <Property Name="Email" Type="varchar" MaxLength="100" />
+          <Property Name="Mobile" Type="varchar" MaxLength="15" />
+          <Property Name="DOB" Type="date" />
+          <Property Name="Batch" Type="varchar" MaxLength="50" />
+          <Property Name="Password" Type="varchar" MaxLength="20" />
+          <Property Name="CreateDate" Type="datetime" />
+          <Property Name="IsActive" Type="bit" />
+          <Property Name="University" Type="varchar" MaxLength="100" />
+          <Property Name="ImagePath" Type="varchar" MaxLength="300" />
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ProgramName" Type="nvarchar" MaxLength="25" />
+          <Property Name="Semester" Type="varchar" MaxLength="25" />
+          <Property Name="FirstLogin" Type="bit" />
+          <Property Name="DomicileStatus" Type="varchar" MaxLength="75" />
+          <Property Name="Branch" Type="varchar" MaxLength="150" />
+        </EntityType>
+        <EntityType Name="tblAdmissionSystemPersonalDetails">
+          <Key>
+            <PropertyRef Name="ApplicantID" />
+          </Key>
+          <Property Name="ApplicantID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Program" Type="varchar" MaxLength="100" />
+          <Property Name="Branch" Type="varchar" MaxLength="150" />
+          <Property Name="University" Type="varchar" MaxLength="75" />
+          <Property Name="StuName" Type="varchar" MaxLength="200" Nullable="false" />
+          <Property Name="DateOfBirth" Type="date" Nullable="false" />
+          <Property Name="Gender" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="BloodGroup" Type="varchar" MaxLength="10" />
+          <Property Name="AadhaarNumber" Type="varchar" MaxLength="20" />
+          <Property Name="MobileNumber" Type="varchar" MaxLength="15" />
+          <Property Name="AlternateContact" Type="varchar" MaxLength="15" />
+          <Property Name="Email" Type="varchar" MaxLength="150" />
+          <Property Name="ParentName" Type="varchar" MaxLength="200" />
+          <Property Name="ParentEmail" Type="varchar" MaxLength="150" />
+          <Property Name="ParentMobile" Type="varchar" MaxLength="15" />
+          <Property Name="SourceType" Type="varchar" MaxLength="100" />
+          <Property Name="OtherSource" Type="varchar" MaxLength="150" />
+          <Property Name="RegMode" Type="varchar" MaxLength="25" />
+          <Property Name="RegDate" Type="datetime" />
+          <Property Name="RegIP" Type="varchar" MaxLength="25" />
+          <Property Name="RegAmount" Type="decimal" Precision="7" Scale="2" />
+          <Property Name="Appno" Type="int" />
+          <Property Name="TransactionNumber" Type="varchar" MaxLength="15" />
+          <Property Name="TransactionDate" Type="datetime" />
+          <Property Name="TransactionAmount" Type="decimal" Precision="7" Scale="2" />
+          <Property Name="IsAgreed" Type="bit" Nullable="false" />
+          <Property Name="UserId" Type="nvarchar" MaxLength="150" />
+          <Property Name="IsLateralEntry" Type="bit" />
+          <Property Name="PaidStatus" Type="varchar" MaxLength="200" />
+          <Property Name="WhatsAppNumber" Type="nvarchar" MaxLength="20" />
+          <Property Name="Category" Type="nvarchar" MaxLength="100" />
+          <Property Name="DomicileStatus" Type="nvarchar" MaxLength="100" />
+          <Property Name="WhyJoin" Type="nvarchar(max)" />
+          <Property Name="EntranceTestName" Type="varchar" MaxLength="100" />
+          <Property Name="AdmitCardNo" Type="varchar" MaxLength="50" />
+          <Property Name="TestScore" Type="varchar" MaxLength="50" />
+          <Property Name="ImagePath" Type="varchar" MaxLength="255" />
+          <Property Name="WhyDoYouWantToPursue" Type="nvarchar" MaxLength="500" />
+          <Property Name="ProgramType" Type="varchar" MaxLength="100" />
+          <Property Name="Campus" Type="varchar" MaxLength="100" />
+          <Property Name="UTMSource" Type="nvarchar" MaxLength="200" />
+          <Property Name="UTMMedium" Type="nvarchar" MaxLength="200" />
+          <Property Name="UTMCampaign" Type="nvarchar" MaxLength="200" />
+          <Property Name="UTMTerm" Type="nvarchar" MaxLength="200" />
+          <Property Name="UTMContent" Type="nvarchar" MaxLength="200" />
+        </EntityType>
+        <EntityType Name="tblCBPHostelFeeCollection">
+          <Key>
+            <PropertyRef Name="sno" />
+          </Key>
+          <Property Name="TrID" Type="varchar" MaxLength="100" />
+          <Property Name="Enrolno" Type="varchar" MaxLength="25" />
+          <Property Name="University" Type="varchar" MaxLength="150" />
+          <Property Name="HostelType" Type="varchar" MaxLength="150" />
+          <Property Name="Semester" Type="varchar" MaxLength="25" />
+          <Property Name="Amount" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="PaymentDate" Type="datetime" />
+          <Property Name="IPAddress" Type="varchar" MaxLength="50" />
+          <Property Name="OrderNo" Type="varchar" MaxLength="25" />
+          <Property Name="Period" Type="varchar" MaxLength="50" />
+          <Property Name="sno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="AppNo" Type="varchar" MaxLength="30" />
+          <Property Name="RoomNo" Type="varchar" MaxLength="15" />
+          <Property Name="Hostel" Type="varchar" MaxLength="150" />
+          <Property Name="AllocationDate" Type="datetime" />
+          <Property Name="PdfUrl" Type="varchar" MaxLength="200" />
+        </EntityType>
+        <EntityType Name="tblCBPMessFeeCollection">
+          <Key>
+            <PropertyRef Name="sno" />
+          </Key>
+          <Property Name="TrID" Type="varchar" MaxLength="100" />
+          <Property Name="Enrolno" Type="varchar" MaxLength="25" />
+          <Property Name="University" Type="varchar" MaxLength="150" />
+          <Property Name="MessRoom" Type="varchar" MaxLength="50" />
+          <Property Name="Semester" Type="varchar" MaxLength="25" />
+          <Property Name="Amount" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="IPAddress" Type="varchar" MaxLength="50" />
+          <Property Name="Period" Type="varchar" MaxLength="50" />
+          <Property Name="sno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="AppNo" Type="varchar" MaxLength="30" />
+          <Property Name="AllocationDate" Type="datetime" />
+        </EntityType>
+        <EntityType Name="tblCBPTransportFeeCollection">
+          <Key>
+            <PropertyRef Name="TrID" />
+          </Key>
+          <Property Name="sno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TrID" Type="varchar" MaxLength="100" Nullable="false" />
+          <Property Name="Enrolno" Type="varchar" MaxLength="25" />
+          <Property Name="University" Type="varchar" MaxLength="150" />
+          <Property Name="RouteName" Type="varchar" MaxLength="50" />
+          <Property Name="BoardingPoint" Type="varchar" MaxLength="150" />
+          <Property Name="Semester" Type="varchar" MaxLength="15" />
+          <Property Name="Amount" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="OrderNo" Type="varchar" MaxLength="25" />
+          <Property Name="PaymentDate" Type="datetime" />
+          <Property Name="TrStatus" Type="varchar" MaxLength="15" />
+          <Property Name="TrDate" Type="datetime" />
+          <Property Name="TrNumber" Type="varchar" MaxLength="15" />
+          <Property Name="TrOrderNo" Type="varchar" MaxLength="25" />
+          <Property Name="TrCategory" Type="varchar" MaxLength="50" />
+          <Property Name="TrAmount" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="Period" Type="varchar" MaxLength="50" />
+          <Property Name="Mode" Type="varchar" MaxLength="25" />
+          <Property Name="QRCode" Type="nvarchar(max)" />
+          <Property Name="StartDate" Type="datetime" />
+          <Property Name="EndDate" Type="datetime" />
+          <Property Name="FromDate" Type="datetime" />
+          <Property Name="ToDate" Type="datetime" />
+          <Property Name="DependentStudent" Type="varchar" MaxLength="15" />
+          <Property Name="AppNo" Type="varchar" MaxLength="30" />
+        </EntityType>
+        <EntityType Name="tblCBPTrasnportBoardingPoints">
+          <Key>
+            <PropertyRef Name="Sno" />
+          </Key>
+          <Property Name="RouteNo" Type="varchar" MaxLength="15" />
+          <Property Name="BoardPoint" Type="varchar" MaxLength="150" />
+          <Property Name="University" Type="varchar" MaxLength="100" />
+          <Property Name="BoardPointStatus" Type="varchar" MaxLength="15" />
+          <Property Name="InsertDate" Type="datetime" />
+          <Property Name="RouteOrder" Type="int" />
+          <Property Name="TransportFee" Type="int" />
+          <Property Name="Sno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+        </EntityType>
+        <EntityType Name="tblCBPTrasnportRouteMaster">
+          <Key>
+            <PropertyRef Name="RouteNo" />
+          </Key>
+          <Property Name="Sno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="RouteNo" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="RouteName" Type="varchar" MaxLength="100" />
+          <Property Name="RouteDesc" Type="varchar" MaxLength="150" />
+          <Property Name="RouteStartTime" Type="varchar" MaxLength="20" />
+          <Property Name="RouteFee" Type="float" />
+          <Property Name="University" Type="varchar" MaxLength="100" />
+          <Property Name="InsertDate" Type="datetime" />
+          <Property Name="RouteStatus" Type="varchar" MaxLength="15" />
+          <Property Name="routeorder" Type="smallint" />
+          <Property Name="TotalSeats" Type="int" />
+          <Property Name="AvailableSeats" Type="int" />
+        </EntityType>
+        <EntityType Name="TblFeeDetails">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="USERID" Type="nvarchar" MaxLength="200" Nullable="false" />
+          <Property Name="Name" Type="nvarchar" MaxLength="100" />
+          <Property Name="EnrollmentNo" Type="nvarchar" MaxLength="50" />
+          <Property Name="ProgramName" Type="nvarchar" MaxLength="100" />
+          <Property Name="FeeParticular" Type="nvarchar" MaxLength="100" />
+          <Property Name="Amount" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="Paid" Type="varchar" MaxLength="50" />
+          <Property Name="TransactionOrder" Type="nvarchar" MaxLength="50" />
+          <Property Name="TransactionDate" Type="datetime" />
+          <Property Name="TransactionAmount" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="OrderNo" Type="varchar" MaxLength="50" />
+          <Property Name="Category" Type="varchar" MaxLength="100" />
+          <Property Name="TransactionStatus" Type="varchar" MaxLength="50" />
+          <Property Name="DateCreated" Type="datetime" />
+          <Property Name="CurrentSemester" Type="int" />
+          <Property Name="TotalAmount" Type="decimal" Precision="18" Scale="2" />
+          <Property Name="RoomType" Type="varchar" MaxLength="50" />
+          <Property Name="NoOfPapers" Type="int" />
+          <Property Name="Semester" Type="varchar" MaxLength="25" />
+          <Property Name="AppNo" Type="varchar" MaxLength="10" />
+          <Property Name="University" Type="varchar" MaxLength="150" />
+          <Property Name="DueAmount" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="Duration" Type="varchar" MaxLength="150" />
+        </EntityType>
+        <EntityType Name="TblHostelHistory">
+          <Key>
+            <PropertyRef Name="Sno" />
+          </Key>
+          <Property Name="Sno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="EnrollmentNo" Type="varchar" MaxLength="25" />
+          <Property Name="HostelName" Type="varchar" MaxLength="50" />
+          <Property Name="RoomNo" Type="varchar" MaxLength="20" />
+          <Property Name="VacatedDate" Type="datetime" />
+          <Property Name="AllocationDate" Type="datetime" />
+          <Property Name="VacatedBy" Type="varchar" MaxLength="50" />
+          <Property Name="OldPdfUrl" Type="varchar" MaxLength="150" />
+          <Property Name="Ip" Type="varchar" MaxLength="20" />
+          <Property Name="InsertedDate" Type="datetime" />
+          <Property Name="Reason" Type="varchar" MaxLength="500" />
+          <Property Name="Semester" Type="varchar" MaxLength="50" />
+          <Property Name="PublicIp" Type="varchar" MaxLength="150" />
+        </EntityType>
+        <EntityType Name="TblLogin">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="EmployeeId" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="Password" Type="varchar" MaxLength="20" />
+          <Property Name="Name" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="Role" Type="varchar" MaxLength="25" />
+          <Property Name="Mobile" Type="varchar" MaxLength="12" />
+          <Property Name="Email" Type="varchar" MaxLength="150" />
+          <Property Name="University" Type="varchar" MaxLength="150" />
+          <Property Name="Salt" Type="nvarchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="tblStudentSemesterFeeMaster">
+          <Key>
+            <PropertyRef Name="Sno" />
+          </Key>
+          <Property Name="Sno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Enroll" Type="varchar" MaxLength="30" />
+          <Property Name="AppNo" Type="varchar" MaxLength="30" />
+          <Property Name="Semester" Type="varchar" MaxLength="15" />
+          <Property Name="Amount" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="ScholarshipAmount" Type="varchar" MaxLength="50" />
+          <Property Name="ScholarshipReason" Type="varchar" MaxLength="150" />
+          <Property Name="DueAmount" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="PaidType" Type="varchar" MaxLength="30" />
+          <Property Name="PaidAmount" Type="decimal" Precision="18" Scale="0" />
+        </EntityType>
+        <EntityContainer Name="FeeManagementModelStoreContainer">
+          <EntitySet Name="StudentTbl" EntityType="Self.StudentTbl" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblAdmissionSystemPersonalDetails" EntityType="Self.tblAdmissionSystemPersonalDetails" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblCBPHostelFeeCollection" EntityType="Self.tblCBPHostelFeeCollection" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblCBPMessFeeCollection" EntityType="Self.tblCBPMessFeeCollection" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblCBPTransportFeeCollection" EntityType="Self.tblCBPTransportFeeCollection" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblCBPTrasnportBoardingPoints" EntityType="Self.tblCBPTrasnportBoardingPoints" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblCBPTrasnportRouteMaster" EntityType="Self.tblCBPTrasnportRouteMaster" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TblFeeDetails" EntityType="Self.TblFeeDetails" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TblHostelHistory" EntityType="Self.TblHostelHistory" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TblLogin" EntityType="Self.TblLogin" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblStudentSemesterFeeMaster" EntityType="Self.tblStudentSemesterFeeMaster" Schema="dbo" store:Type="Tables" />
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="FeeManagementModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="StudentTbl">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="AppNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="EnrollmentNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Gender" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Mobile" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="DOB" Type="DateTime" Precision="0" />
+          <Property Name="Batch" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Password" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="CreateDate" Type="DateTime" Precision="3" />
+          <Property Name="IsActive" Type="Boolean" />
+          <Property Name="University" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="ImagePath" Type="String" MaxLength="300" FixedLength="false" Unicode="false" />
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ProgramName" Type="String" MaxLength="25" FixedLength="false" Unicode="true" />
+          <Property Name="Semester" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="FirstLogin" Type="Boolean" />
+          <Property Name="DomicileStatus" Type="String" MaxLength="75" FixedLength="false" Unicode="false" />
+          <Property Name="Branch" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tblAdmissionSystemPersonalDetail">
+          <Key>
+            <PropertyRef Name="ApplicantID" />
+          </Key>
+          <Property Name="ApplicantID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Program" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Branch" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="University" Type="String" MaxLength="75" FixedLength="false" Unicode="false" />
+          <Property Name="StuName" Type="String" MaxLength="200" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="DateOfBirth" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Gender" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="BloodGroup" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="AadhaarNumber" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="MobileNumber" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="AlternateContact" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="ParentName" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+          <Property Name="ParentEmail" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="ParentMobile" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="SourceType" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="OtherSource" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="RegMode" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="RegDate" Type="DateTime" Precision="3" />
+          <Property Name="RegIP" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="RegAmount" Type="Decimal" Precision="7" Scale="2" />
+          <Property Name="Appno" Type="Int32" />
+          <Property Name="TransactionNumber" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TransactionDate" Type="DateTime" Precision="3" />
+          <Property Name="TransactionAmount" Type="Decimal" Precision="7" Scale="2" />
+          <Property Name="IsAgreed" Type="Boolean" Nullable="false" />
+          <Property Name="UserId" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+          <Property Name="IsLateralEntry" Type="Boolean" />
+          <Property Name="PaidStatus" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+          <Property Name="WhatsAppNumber" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="Category" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="DomicileStatus" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="WhyJoin" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="EntranceTestName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="AdmitCardNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="TestScore" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="ImagePath" Type="String" MaxLength="255" FixedLength="false" Unicode="false" />
+          <Property Name="WhyDoYouWantToPursue" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="ProgramType" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Campus" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="UTMSource" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="UTMMedium" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="UTMCampaign" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="UTMTerm" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="UTMContent" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <EntityType Name="tblCBPHostelFeeCollection">
+          <Key>
+            <PropertyRef Name="sno" />
+          </Key>
+          <Property Name="TrID" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Enrolno" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="University" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="HostelType" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="Semester" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="Amount" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="PaymentDate" Type="DateTime" Precision="3" />
+          <Property Name="IPAddress" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="OrderNo" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="Period" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="sno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="AppNo" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="RoomNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Hostel" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="AllocationDate" Type="DateTime" Precision="3" />
+          <Property Name="PdfUrl" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tblCBPMessFeeCollection">
+          <Key>
+            <PropertyRef Name="sno" />
+          </Key>
+          <Property Name="TrID" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Enrolno" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="University" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="MessRoom" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Semester" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="Amount" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="IPAddress" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Period" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="sno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="AppNo" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="AllocationDate" Type="DateTime" Precision="3" />
+        </EntityType>
+        <EntityType Name="tblCBPTransportFeeCollection">
+          <Key>
+            <PropertyRef Name="TrID" />
+          </Key>
+          <Property Name="sno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TrID" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Enrolno" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="University" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="RouteName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="BoardingPoint" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="Semester" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Amount" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="OrderNo" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="PaymentDate" Type="DateTime" Precision="3" />
+          <Property Name="TrStatus" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TrDate" Type="DateTime" Precision="3" />
+          <Property Name="TrNumber" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TrOrderNo" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="TrCategory" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="TrAmount" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="Period" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Mode" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="QRCode" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="StartDate" Type="DateTime" Precision="3" />
+          <Property Name="EndDate" Type="DateTime" Precision="3" />
+          <Property Name="FromDate" Type="DateTime" Precision="3" />
+          <Property Name="ToDate" Type="DateTime" Precision="3" />
+          <Property Name="DependentStudent" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="AppNo" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tblCBPTrasnportBoardingPoint">
+          <Key>
+            <PropertyRef Name="Sno" />
+          </Key>
+          <Property Name="RouteNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="BoardPoint" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="University" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="BoardPointStatus" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="InsertDate" Type="DateTime" Precision="3" />
+          <Property Name="RouteOrder" Type="Int32" />
+          <Property Name="TransportFee" Type="Int32" />
+          <Property Name="Sno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+        </EntityType>
+        <EntityType Name="tblCBPTrasnportRouteMaster">
+          <Key>
+            <PropertyRef Name="RouteNo" />
+          </Key>
+          <Property Name="Sno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="RouteNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="RouteName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="RouteDesc" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="RouteStartTime" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="RouteFee" Type="Double" />
+          <Property Name="University" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="InsertDate" Type="DateTime" Precision="3" />
+          <Property Name="RouteStatus" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="routeorder" Type="Int16" />
+          <Property Name="TotalSeats" Type="Int32" />
+          <Property Name="AvailableSeats" Type="Int32" />
+        </EntityType>
+        <EntityType Name="TblFeeDetail">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="USERID" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="EnrollmentNo" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="ProgramName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FeeParticular" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Amount" Type="Decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="Paid" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="TransactionOrder" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="TransactionDate" Type="DateTime" Precision="3" />
+          <Property Name="TransactionAmount" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="OrderNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Category" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="TransactionStatus" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="DateCreated" Type="DateTime" Precision="3" />
+          <Property Name="CurrentSemester" Type="Int32" />
+          <Property Name="TotalAmount" Type="Decimal" Precision="18" Scale="2" />
+          <Property Name="RoomType" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="NoOfPapers" Type="Int32" />
+          <Property Name="Semester" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="AppNo" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="University" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="DueAmount" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="Duration" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="TblHostelHistory">
+          <Key>
+            <PropertyRef Name="Sno" />
+          </Key>
+          <Property Name="Sno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="EnrollmentNo" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="HostelName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="RoomNo" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="VacatedDate" Type="DateTime" Precision="3" />
+          <Property Name="AllocationDate" Type="DateTime" Precision="3" />
+          <Property Name="VacatedBy" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="OldPdfUrl" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="Ip" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="InsertedDate" Type="DateTime" Precision="3" />
+          <Property Name="Reason" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Semester" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="PublicIp" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="TblLogin">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="EmployeeId" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Password" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Role" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="Mobile" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="University" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="Salt" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <EntityType Name="tblStudentSemesterFeeMaster">
+          <Key>
+            <PropertyRef Name="Sno" />
+          </Key>
+          <Property Name="Sno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Enroll" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="AppNo" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="Semester" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Amount" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="ScholarshipAmount" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="ScholarshipReason" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+          <Property Name="DueAmount" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="PaidType" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="PaidAmount" Type="Decimal" Precision="18" Scale="0" />
+        </EntityType>
+        <EntityContainer Name="FeeManagementEntities1" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="StudentTbls" EntityType="Self.StudentTbl" />
+          <EntitySet Name="tblAdmissionSystemPersonalDetails" EntityType="Self.tblAdmissionSystemPersonalDetail" />
+          <EntitySet Name="tblCBPHostelFeeCollections" EntityType="Self.tblCBPHostelFeeCollection" />
+          <EntitySet Name="tblCBPMessFeeCollections" EntityType="Self.tblCBPMessFeeCollection" />
+          <EntitySet Name="tblCBPTransportFeeCollections" EntityType="Self.tblCBPTransportFeeCollection" />
+          <EntitySet Name="tblCBPTrasnportBoardingPoints" EntityType="Self.tblCBPTrasnportBoardingPoint" />
+          <EntitySet Name="tblCBPTrasnportRouteMasters" EntityType="Self.tblCBPTrasnportRouteMaster" />
+          <EntitySet Name="TblFeeDetails" EntityType="Self.TblFeeDetail" />
+          <EntitySet Name="TblHostelHistories" EntityType="Self.TblHostelHistory" />
+          <EntitySet Name="TblLogins" EntityType="Self.TblLogin" />
+          <EntitySet Name="tblStudentSemesterFeeMasters" EntityType="Self.tblStudentSemesterFeeMaster" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="FeeManagementModelStoreContainer" CdmEntityContainer="FeeManagementEntities1">
+          <EntitySetMapping Name="StudentTbls">
+            <EntityTypeMapping TypeName="FeeManagementModel.StudentTbl">
+              <MappingFragment StoreEntitySet="StudentTbl">
+                <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+                <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Gender" ColumnName="Gender" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+                <ScalarProperty Name="DOB" ColumnName="DOB" />
+                <ScalarProperty Name="Batch" ColumnName="Batch" />
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="CreateDate" ColumnName="CreateDate" />
+                <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="ImagePath" ColumnName="ImagePath" />
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="ProgramName" ColumnName="ProgramName" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+                <ScalarProperty Name="FirstLogin" ColumnName="FirstLogin" />
+                <ScalarProperty Name="DomicileStatus" ColumnName="DomicileStatus" />
+                <ScalarProperty Name="Branch" ColumnName="Branch" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblAdmissionSystemPersonalDetails">
+            <EntityTypeMapping TypeName="FeeManagementModel.tblAdmissionSystemPersonalDetail">
+              <MappingFragment StoreEntitySet="tblAdmissionSystemPersonalDetails">
+                <ScalarProperty Name="ApplicantID" ColumnName="ApplicantID" />
+                <ScalarProperty Name="Program" ColumnName="Program" />
+                <ScalarProperty Name="Branch" ColumnName="Branch" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="StuName" ColumnName="StuName" />
+                <ScalarProperty Name="DateOfBirth" ColumnName="DateOfBirth" />
+                <ScalarProperty Name="Gender" ColumnName="Gender" />
+                <ScalarProperty Name="BloodGroup" ColumnName="BloodGroup" />
+                <ScalarProperty Name="AadhaarNumber" ColumnName="AadhaarNumber" />
+                <ScalarProperty Name="MobileNumber" ColumnName="MobileNumber" />
+                <ScalarProperty Name="AlternateContact" ColumnName="AlternateContact" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="ParentName" ColumnName="ParentName" />
+                <ScalarProperty Name="ParentEmail" ColumnName="ParentEmail" />
+                <ScalarProperty Name="ParentMobile" ColumnName="ParentMobile" />
+                <ScalarProperty Name="SourceType" ColumnName="SourceType" />
+                <ScalarProperty Name="OtherSource" ColumnName="OtherSource" />
+                <ScalarProperty Name="RegMode" ColumnName="RegMode" />
+                <ScalarProperty Name="RegDate" ColumnName="RegDate" />
+                <ScalarProperty Name="RegIP" ColumnName="RegIP" />
+                <ScalarProperty Name="RegAmount" ColumnName="RegAmount" />
+                <ScalarProperty Name="Appno" ColumnName="Appno" />
+                <ScalarProperty Name="TransactionNumber" ColumnName="TransactionNumber" />
+                <ScalarProperty Name="TransactionDate" ColumnName="TransactionDate" />
+                <ScalarProperty Name="TransactionAmount" ColumnName="TransactionAmount" />
+                <ScalarProperty Name="IsAgreed" ColumnName="IsAgreed" />
+                <ScalarProperty Name="UserId" ColumnName="UserId" />
+                <ScalarProperty Name="IsLateralEntry" ColumnName="IsLateralEntry" />
+                <ScalarProperty Name="PaidStatus" ColumnName="PaidStatus" />
+                <ScalarProperty Name="WhatsAppNumber" ColumnName="WhatsAppNumber" />
+                <ScalarProperty Name="Category" ColumnName="Category" />
+                <ScalarProperty Name="DomicileStatus" ColumnName="DomicileStatus" />
+                <ScalarProperty Name="WhyJoin" ColumnName="WhyJoin" />
+                <ScalarProperty Name="EntranceTestName" ColumnName="EntranceTestName" />
+                <ScalarProperty Name="AdmitCardNo" ColumnName="AdmitCardNo" />
+                <ScalarProperty Name="TestScore" ColumnName="TestScore" />
+                <ScalarProperty Name="ImagePath" ColumnName="ImagePath" />
+                <ScalarProperty Name="WhyDoYouWantToPursue" ColumnName="WhyDoYouWantToPursue" />
+                <ScalarProperty Name="ProgramType" ColumnName="ProgramType" />
+                <ScalarProperty Name="Campus" ColumnName="Campus" />
+                <ScalarProperty Name="UTMSource" ColumnName="UTMSource" />
+                <ScalarProperty Name="UTMMedium" ColumnName="UTMMedium" />
+                <ScalarProperty Name="UTMCampaign" ColumnName="UTMCampaign" />
+                <ScalarProperty Name="UTMTerm" ColumnName="UTMTerm" />
+                <ScalarProperty Name="UTMContent" ColumnName="UTMContent" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblCBPHostelFeeCollections">
+            <EntityTypeMapping TypeName="FeeManagementModel.tblCBPHostelFeeCollection">
+              <MappingFragment StoreEntitySet="tblCBPHostelFeeCollection">
+                <ScalarProperty Name="TrID" ColumnName="TrID" />
+                <ScalarProperty Name="Enrolno" ColumnName="Enrolno" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="HostelType" ColumnName="HostelType" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+                <ScalarProperty Name="Amount" ColumnName="Amount" />
+                <ScalarProperty Name="PaymentDate" ColumnName="PaymentDate" />
+                <ScalarProperty Name="IPAddress" ColumnName="IPAddress" />
+                <ScalarProperty Name="OrderNo" ColumnName="OrderNo" />
+                <ScalarProperty Name="Period" ColumnName="Period" />
+                <ScalarProperty Name="sno" ColumnName="sno" />
+                <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+                <ScalarProperty Name="RoomNo" ColumnName="RoomNo" />
+                <ScalarProperty Name="Hostel" ColumnName="Hostel" />
+                <ScalarProperty Name="AllocationDate" ColumnName="AllocationDate" />
+                <ScalarProperty Name="PdfUrl" ColumnName="PdfUrl" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblCBPMessFeeCollections">
+            <EntityTypeMapping TypeName="FeeManagementModel.tblCBPMessFeeCollection">
+              <MappingFragment StoreEntitySet="tblCBPMessFeeCollection">
+                <ScalarProperty Name="TrID" ColumnName="TrID" />
+                <ScalarProperty Name="Enrolno" ColumnName="Enrolno" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="MessRoom" ColumnName="MessRoom" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+                <ScalarProperty Name="Amount" ColumnName="Amount" />
+                <ScalarProperty Name="IPAddress" ColumnName="IPAddress" />
+                <ScalarProperty Name="Period" ColumnName="Period" />
+                <ScalarProperty Name="sno" ColumnName="sno" />
+                <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+                <ScalarProperty Name="AllocationDate" ColumnName="AllocationDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblCBPTransportFeeCollections">
+            <EntityTypeMapping TypeName="FeeManagementModel.tblCBPTransportFeeCollection">
+              <MappingFragment StoreEntitySet="tblCBPTransportFeeCollection">
+                <ScalarProperty Name="sno" ColumnName="sno" />
+                <ScalarProperty Name="TrID" ColumnName="TrID" />
+                <ScalarProperty Name="Enrolno" ColumnName="Enrolno" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="RouteName" ColumnName="RouteName" />
+                <ScalarProperty Name="BoardingPoint" ColumnName="BoardingPoint" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+                <ScalarProperty Name="Amount" ColumnName="Amount" />
+                <ScalarProperty Name="OrderNo" ColumnName="OrderNo" />
+                <ScalarProperty Name="PaymentDate" ColumnName="PaymentDate" />
+                <ScalarProperty Name="TrStatus" ColumnName="TrStatus" />
+                <ScalarProperty Name="TrDate" ColumnName="TrDate" />
+                <ScalarProperty Name="TrNumber" ColumnName="TrNumber" />
+                <ScalarProperty Name="TrOrderNo" ColumnName="TrOrderNo" />
+                <ScalarProperty Name="TrCategory" ColumnName="TrCategory" />
+                <ScalarProperty Name="TrAmount" ColumnName="TrAmount" />
+                <ScalarProperty Name="Period" ColumnName="Period" />
+                <ScalarProperty Name="Mode" ColumnName="Mode" />
+                <ScalarProperty Name="QRCode" ColumnName="QRCode" />
+                <ScalarProperty Name="StartDate" ColumnName="StartDate" />
+                <ScalarProperty Name="EndDate" ColumnName="EndDate" />
+                <ScalarProperty Name="FromDate" ColumnName="FromDate" />
+                <ScalarProperty Name="ToDate" ColumnName="ToDate" />
+                <ScalarProperty Name="DependentStudent" ColumnName="DependentStudent" />
+                <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblCBPTrasnportBoardingPoints">
+            <EntityTypeMapping TypeName="FeeManagementModel.tblCBPTrasnportBoardingPoint">
+              <MappingFragment StoreEntitySet="tblCBPTrasnportBoardingPoints">
+                <ScalarProperty Name="RouteNo" ColumnName="RouteNo" />
+                <ScalarProperty Name="BoardPoint" ColumnName="BoardPoint" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="BoardPointStatus" ColumnName="BoardPointStatus" />
+                <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+                <ScalarProperty Name="RouteOrder" ColumnName="RouteOrder" />
+                <ScalarProperty Name="TransportFee" ColumnName="TransportFee" />
+                <ScalarProperty Name="Sno" ColumnName="Sno" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblCBPTrasnportRouteMasters">
+            <EntityTypeMapping TypeName="FeeManagementModel.tblCBPTrasnportRouteMaster">
+              <MappingFragment StoreEntitySet="tblCBPTrasnportRouteMaster">
+                <ScalarProperty Name="Sno" ColumnName="Sno" />
+                <ScalarProperty Name="RouteNo" ColumnName="RouteNo" />
+                <ScalarProperty Name="RouteName" ColumnName="RouteName" />
+                <ScalarProperty Name="RouteDesc" ColumnName="RouteDesc" />
+                <ScalarProperty Name="RouteStartTime" ColumnName="RouteStartTime" />
+                <ScalarProperty Name="RouteFee" ColumnName="RouteFee" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="InsertDate" ColumnName="InsertDate" />
+                <ScalarProperty Name="RouteStatus" ColumnName="RouteStatus" />
+                <ScalarProperty Name="routeorder" ColumnName="routeorder" />
+                <ScalarProperty Name="TotalSeats" ColumnName="TotalSeats" />
+                <ScalarProperty Name="AvailableSeats" ColumnName="AvailableSeats" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TblFeeDetails">
+            <EntityTypeMapping TypeName="FeeManagementModel.TblFeeDetail">
+              <MappingFragment StoreEntitySet="TblFeeDetails">
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="USERID" ColumnName="USERID" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+                <ScalarProperty Name="ProgramName" ColumnName="ProgramName" />
+                <ScalarProperty Name="FeeParticular" ColumnName="FeeParticular" />
+                <ScalarProperty Name="Amount" ColumnName="Amount" />
+                <ScalarProperty Name="Paid" ColumnName="Paid" />
+                <ScalarProperty Name="TransactionOrder" ColumnName="TransactionOrder" />
+                <ScalarProperty Name="TransactionDate" ColumnName="TransactionDate" />
+                <ScalarProperty Name="TransactionAmount" ColumnName="TransactionAmount" />
+                <ScalarProperty Name="OrderNo" ColumnName="OrderNo" />
+                <ScalarProperty Name="Category" ColumnName="Category" />
+                <ScalarProperty Name="TransactionStatus" ColumnName="TransactionStatus" />
+                <ScalarProperty Name="DateCreated" ColumnName="DateCreated" />
+                <ScalarProperty Name="CurrentSemester" ColumnName="CurrentSemester" />
+                <ScalarProperty Name="TotalAmount" ColumnName="TotalAmount" />
+                <ScalarProperty Name="RoomType" ColumnName="RoomType" />
+                <ScalarProperty Name="NoOfPapers" ColumnName="NoOfPapers" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+                <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="DueAmount" ColumnName="DueAmount" />
+                <ScalarProperty Name="Duration" ColumnName="Duration" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TblHostelHistories">
+            <EntityTypeMapping TypeName="FeeManagementModel.TblHostelHistory">
+              <MappingFragment StoreEntitySet="TblHostelHistory">
+                <ScalarProperty Name="Sno" ColumnName="Sno" />
+                <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+                <ScalarProperty Name="HostelName" ColumnName="HostelName" />
+                <ScalarProperty Name="RoomNo" ColumnName="RoomNo" />
+                <ScalarProperty Name="VacatedDate" ColumnName="VacatedDate" />
+                <ScalarProperty Name="AllocationDate" ColumnName="AllocationDate" />
+                <ScalarProperty Name="VacatedBy" ColumnName="VacatedBy" />
+                <ScalarProperty Name="OldPdfUrl" ColumnName="OldPdfUrl" />
+                <ScalarProperty Name="Ip" ColumnName="Ip" />
+                <ScalarProperty Name="InsertedDate" ColumnName="InsertedDate" />
+                <ScalarProperty Name="Reason" ColumnName="Reason" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+                <ScalarProperty Name="PublicIp" ColumnName="PublicIp" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TblLogins">
+            <EntityTypeMapping TypeName="FeeManagementModel.TblLogin">
+              <MappingFragment StoreEntitySet="TblLogin">
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="EmployeeId" ColumnName="EmployeeId" />
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="Role" ColumnName="Role" />
+                <ScalarProperty Name="Mobile" ColumnName="Mobile" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="University" ColumnName="University" />
+                <ScalarProperty Name="Salt" ColumnName="Salt" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tblStudentSemesterFeeMasters">
+            <EntityTypeMapping TypeName="FeeManagementModel.tblStudentSemesterFeeMaster">
+              <MappingFragment StoreEntitySet="tblStudentSemesterFeeMaster">
+                <ScalarProperty Name="Sno" ColumnName="Sno" />
+                <ScalarProperty Name="Enroll" ColumnName="Enroll" />
+                <ScalarProperty Name="AppNo" ColumnName="AppNo" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+                <ScalarProperty Name="Amount" ColumnName="Amount" />
+                <ScalarProperty Name="ScholarshipAmount" ColumnName="ScholarshipAmount" />
+                <ScalarProperty Name="ScholarshipReason" ColumnName="ScholarshipReason" />
+                <ScalarProperty Name="DueAmount" ColumnName="DueAmount" />
+                <ScalarProperty Name="PaidType" ColumnName="PaidType" />
+                <ScalarProperty Name="PaidAmount" ColumnName="PaidAmount" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

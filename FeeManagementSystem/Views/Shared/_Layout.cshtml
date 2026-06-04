@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundels/modernizr")
+    <script src="jquery-1.11.2.js"></script>
+    <script src="//cnd.datatables.net/1.10.7/js/jquery.dataTables.min.js"></script>
+    <script src="//cnd.datatables.net/tableTools/2.2.4/js/dataTables.dataTools.min.js"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            var table = $('#tblFeeDetails').dataTable();
+            var tableTools = new $.fn.dataTable.TableTools(table, {
+                'sSwfPath': '//cnd.datatables.net/table.net/tabletools/2.2.4/swf/copy_xls_pdf_swf'
+            });
+            $(tableTools.fnContainer());
+        });
+    </script>
+</head>
+<body>
+    <div>
+        @RenderBody()
+    </div>
+    <style>
+        .table-container {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 25px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        }
+
+        .custom-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            font-family: 'Segoe UI',sans-serif;
+        }
+
+            .custom-table thead {
+                background: linear-gradient(135deg,#4b6cb7,#182848);
+                color: white;
+            }
+
+            .custom-table th {
+                padding: 12px;
+                text-align: center;
+                font-weight: 600;
+                letter-spacing: 0.5px;
+            }
+
+            .custom-table td {
+                padding: 10px;
+                text-align: center;
+                border-bottom: 1px solid #eaeaea;
+            }
+
+            .custom-table tbody tr:hover {
+                background: #f6f9ff;
+                transition: 0.3s;
+            }
+
+            .custom-table tbody tr:nth-child(even) {
+                background: #fafafa;
+            }
+
+        body {
+            background: #f4f7fb;
+        }
+    </style>
+
+
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

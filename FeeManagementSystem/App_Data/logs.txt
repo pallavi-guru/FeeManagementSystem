@@ -1,0 +1,2601 @@
+04-06-2026 00:11:01
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 00:11:34
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 00:11:34
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 00:11:34
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:01:31
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:01:51
+UserId   : UnknownUser
+Action   : Login Failed
+Page     : Account/Login
+Details  : Attempted Username=41123
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:52:42
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:53:06
+UserId   : UnknownUser
+Action   : Login Failed
+Page     : Account/Login
+Details  : Attempted Username=Admin
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:53:21
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:53:21
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:53:21
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:53:34
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:56:20
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:56:44
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:56:44
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:56:44
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:56:55
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:57:04
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/SI
+Details  : User navigated to Account/SI
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:57:05
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/SI
+Details  : User navigated to Account/SI
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:57:18
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:57:21
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:57:32
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:59:09
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:59:35
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:59:35
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:59:35
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 10:59:38
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 11:00:18
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 11:00:25
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 11:29:22
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 11:29:28
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 11:29:28
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 11:29:28
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 11:29:37
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:19
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:26
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:26
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:26
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:31
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:33
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:37
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/SI
+Details  : User navigated to Account/SI
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:43
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:49
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:25:51
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:26:18
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:32:24
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:32:33
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:32:33
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:32:33
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:32:51
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:38:32
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:38:33
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:38:33
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:38:34
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:38:34
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:38:43
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:38:45
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:39:08
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:39:12
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:39:35
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:39:38
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:39:53
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messfeedetails
+Details  : User navigated to FeeMgtDashboard/messfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:02
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:07
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:07
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:16
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:26
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:31
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:36
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/Transportfeedetails
+Details  : User navigated to FeeMgtDashboard/Transportfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:40:57
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:41:00
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:43:05
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:43:17
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:43:17
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:43:17
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:11
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:12
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:27
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessReport
+Details  : User navigated to FeeMgtDashboard/MessReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:28
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessReport
+Details  : User navigated to FeeMgtDashboard/MessReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:30
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/ChangeMess
+Details  : User navigated to FeeMgtDashboard/ChangeMess
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:35
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/Requests
+Details  : User navigated to FeeMgtDashboard/Requests
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:40
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentHistory
+Details  : User navigated to FeeMgtDashboard/StudentHistory
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:45
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:47
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:44:57
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:45:13
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:45:16
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:45:18
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:47:53
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:47:58
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:48:05
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:53:49
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:53:53
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:55:12
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:55:15
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 12:59:44
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:01
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:12
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:21
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:21
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:21
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:24
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:30
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:00:32
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:01:14
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:01:16
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:01:37
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:03:39
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:03:55
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:04:01
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:04:01
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:04:07
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:04:09
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:04:14
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:06:43
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:07:06
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:12:18
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:12:28
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:12:28
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:12:28
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:12:30
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:12:48
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:12:49
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:19:48
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:19:53
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:19:53
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:19:54
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:20:15
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:22:22
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:22:50
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:22:50
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:22:50
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:23:03
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:23:12
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:23:15
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:23:47
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:23:51
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:23:55
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:24:01
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:01
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:16
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:17
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:21
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:23
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:33
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:56
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:25:58
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:26:00
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:26:52
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:26:54
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:27:00
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:05
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:21
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:26
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:27
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:37
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:41
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:42
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:30:51
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:37:23
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:37:23
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:42:24
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:42:24
+UserId   : 65874
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:42:24
+UserId   : 65874
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:42:24
+UserId   : 65874
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelAdminDashboard
+Details  : User navigated to FeeMgtDashboard/HostelAdminDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:43:17
+UserId   : 65874
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:43:25
+UserId   : 65874
+Action   : Page Visited
+Page     : FeeMgtDashboard/messfeedetails
+Details  : User navigated to FeeMgtDashboard/messfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:43:26
+UserId   : 65874
+Action   : Page Visited
+Page     : FeeMgtDashboard/messfeedetails
+Details  : User navigated to FeeMgtDashboard/messfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:43:48
+UserId   : 65874
+Action   : Page Visited
+Page     : FeeMgtDashboard/messfeedetails
+Details  : User navigated to FeeMgtDashboard/messfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:43:55
+UserId   : 65874
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelAdminDashboard
+Details  : User navigated to FeeMgtDashboard/HostelAdminDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:12
+UserId   : 65874
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:12
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:18
+UserId   : 65874
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:18
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:18
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:18
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:22
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:26
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:34
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:41
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:43
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/Transportfeedetails
+Details  : User navigated to FeeMgtDashboard/Transportfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:44:56
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:45:01
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:45:05
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:59:47
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:59:50
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 13:59:50
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:55:09
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:55:51
+UserId   : IUR
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:55:51
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:55:51
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:55:51
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:56:13
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:56:20
+UserId   : IUR
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:56:20
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:56:20
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:56:20
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:24
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:50
+UserId   : IUR
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:50
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:50
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:50
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:54
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:54
+UserId   : 41123
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:54
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 14:59:54
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:09
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:20
+UserId   : 41123
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:22
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:22
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:36
+UserId   : 41123
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:36
+UserId   : IUR
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:36
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:36
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:36
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:55
+UserId   : IUR
+Action   : Page Visited
+Page     : Account/Login
+Details  : User navigated to Account/Login
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:55
+UserId   : IUR-26
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:55
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:00:55
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:01:07
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:01:13
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:01:17
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:01:28
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:01:37
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/StudentDetail
+Details  : User navigated to Account/StudentDetail
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:01:48
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/FeeReceipt
+Details  : User navigated to Account/FeeReceipt
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:05:07
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:05:45
+UserId   : IUR-26
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:05:45
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:05:45
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:06:01
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:07:10
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:08:26
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:08:30
+UserId   : IUR-26
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:08:30
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:08:30
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:08:44
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:09:15
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:09:20
+UserId   : IUR-26
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:09:20
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:09:20
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:09:25
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:09:34
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:09:37
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:03
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:09
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/messfeedetails
+Details  : User navigated to FeeMgtDashboard/messfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:16
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:19
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:21
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/messReport
+Details  : User navigated to FeeMgtDashboard/messReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:23
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:25
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:10:30
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:08
+UserId   : System
+Action   : Login Page Opened
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:20
+UserId   : IUR-26
+Action   : User Logged In
+Page     : Account/Login
+Details  : User opened login page
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:20
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/DashboardRedirect
+Details  : User navigated to Account/DashboardRedirect
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:20
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:32
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:32
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/StudentInfo
+Details  : User navigated to FeeMgtDashboard/StudentInfo
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:36
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:19:38
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:20:08
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/FeeDetailsReport
+Details  : User navigated to FeeMgtDashboard/FeeDetailsReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:20:21
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/StudentDetail
+Details  : User navigated to Account/StudentDetail
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:20:29
+UserId   : IUR-26
+Action   : Page Visited
+Page     : Account/FeeReceipt
+Details  : User navigated to Account/FeeReceipt
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:21:58
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:22:10
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:22:37
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:23:47
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:24:13
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelFee
+Details  : User navigated to FeeMgtDashboard/HostelFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:24:28
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelHistory
+Details  : User navigated to FeeMgtDashboard/HostelHistory
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:00
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/HostelHistory
+Details  : User navigated to FeeMgtDashboard/HostelHistory
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:10
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:28
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:28
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MessFee
+Details  : User navigated to FeeMgtDashboard/MessFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:31
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/messfeedetails
+Details  : User navigated to FeeMgtDashboard/messfeedetails
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:36
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:41
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:25:47
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:26:04
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:26:15
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:26:25
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:26:42
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:26:44
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/TransportFee
+Details  : User navigated to FeeMgtDashboard/TransportFee
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:26:46
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:26:55
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:28:14
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:28:24
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:28:29
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:29:23
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/MainDashboard
+Details  : User navigated to FeeMgtDashboard/MainDashboard
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:29:39
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------
+04-06-2026 15:30:22
+UserId   : IUR-26
+Action   : Page Visited
+Page     : FeeMgtDashboard/PowerBIReport
+Details  : User navigated to FeeMgtDashboard/PowerBIReport
+IP       : ::1
+Browser  : Chrome
+Device   : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+--------------------------------------------------

@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="collegeModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="MessChangeRequest">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="EnrollmentNo" Type="varchar" MaxLength="50" />
+          <Property Name="Name" Type="varchar" MaxLength="100" />
+          <Property Name="NewMess" Type="int" />
+          <Property Name="Reason" Type="varchar" MaxLength="500" />
+          <Property Name="RequestDate" Type="datetime" />
+          <Property Name="Status" Type="varchar" MaxLength="20" />
+          <Property Name="ApprovedBy" Type="varchar" MaxLength="100" />
+          <Property Name="ApprovedDate" Type="datetime" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'college.dbo.messreport' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="messreport">
+          <Key>
+            <PropertyRef Name="EnrollmentNo" />
+            <PropertyRef Name="MealDate" />
+          </Key>
+          <Property Name="EnrollmentNo" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="Name" Type="varchar" MaxLength="100" />
+          <Property Name="MealDate" Type="date" Nullable="false" />
+          <Property Name="Breakfast" Type="bit" />
+          <Property Name="Lunch" Type="bit" />
+          <Property Name="Dinner" Type="bit" />
+          <Property Name="Snacks" Type="bit" />
+          <Property Name="MessType" Type="int" />
+          <Property Name="Semester" Type="int" />
+        </EntityType>
+        <EntityContainer Name="collegeModelStoreContainer">
+          <EntitySet Name="MessChangeRequest" EntityType="Self.MessChangeRequest" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="messreport" EntityType="Self.messreport" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[messreport].[EnrollmentNo] AS [EnrollmentNo], 
+[messreport].[Name] AS [Name], 
+[messreport].[MealDate] AS [MealDate], 
+[messreport].[Breakfast] AS [Breakfast], 
+[messreport].[Lunch] AS [Lunch], 
+[messreport].[Dinner] AS [Dinner], 
+[messreport].[Snacks] AS [Snacks], 
+[messreport].[MessType] AS [MessType], 
+[messreport].[Semester] AS [Semester]
+FROM [dbo].[messreport] AS [messreport]</DefiningQuery>
+          </EntitySet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="collegeModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="MessChangeRequest">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="EnrollmentNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="NewMess" Type="Int32" />
+          <Property Name="Reason" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="RequestDate" Type="DateTime" Precision="3" />
+          <Property Name="Status" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="ApprovedBy" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="ApprovedDate" Type="DateTime" Precision="3" />
+        </EntityType>
+        <EntityType Name="messreport">
+          <Key>
+            <PropertyRef Name="EnrollmentNo" />
+            <PropertyRef Name="MealDate" />
+          </Key>
+          <Property Name="EnrollmentNo" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="MealDate" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Breakfast" Type="Boolean" />
+          <Property Name="Lunch" Type="Boolean" />
+          <Property Name="Dinner" Type="Boolean" />
+          <Property Name="Snacks" Type="Boolean" />
+          <Property Name="MessType" Type="Int32" />
+          <Property Name="Semester" Type="Int32" />
+        </EntityType>
+        <EntityContainer Name="collegeEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="MessChangeRequests" EntityType="Self.MessChangeRequest" />
+          <EntitySet Name="messreports" EntityType="Self.messreport" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="collegeModelStoreContainer" CdmEntityContainer="collegeEntities">
+          <EntitySetMapping Name="MessChangeRequests">
+            <EntityTypeMapping TypeName="collegeModel.MessChangeRequest">
+              <MappingFragment StoreEntitySet="MessChangeRequest">
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="NewMess" ColumnName="NewMess" />
+                <ScalarProperty Name="Reason" ColumnName="Reason" />
+                <ScalarProperty Name="RequestDate" ColumnName="RequestDate" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="ApprovedBy" ColumnName="ApprovedBy" />
+                <ScalarProperty Name="ApprovedDate" ColumnName="ApprovedDate" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="messreports">
+            <EntityTypeMapping TypeName="collegeModel.messreport">
+              <MappingFragment StoreEntitySet="messreport">
+                <ScalarProperty Name="EnrollmentNo" ColumnName="EnrollmentNo" />
+                <ScalarProperty Name="Name" ColumnName="Name" />
+                <ScalarProperty Name="MealDate" ColumnName="MealDate" />
+                <ScalarProperty Name="Breakfast" ColumnName="Breakfast" />
+                <ScalarProperty Name="Lunch" ColumnName="Lunch" />
+                <ScalarProperty Name="Dinner" ColumnName="Dinner" />
+                <ScalarProperty Name="Snacks" ColumnName="Snacks" />
+                <ScalarProperty Name="MessType" ColumnName="MessType" />
+                <ScalarProperty Name="Semester" ColumnName="Semester" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

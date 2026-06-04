@@ -1,0 +1,314 @@
+﻿@model List<FeeManagementSystem.Models.TblFeeDetail>
+
+@{
+    Layout = null;
+
+    var s = Model.FirstOrDefault();
+    var std = Model.FirstOrDefault();
+    decimal total = 0;
+
+    if (Model != null && Model.Any())
+    {
+        total = Model.Sum(x => x.Amount);
+    }
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+
+    <meta charset="utf-8" />
+
+    <title>Fee Receipt</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background: #f3f3f3;
+            padding: 20px;
+        }
+
+        .receipt {
+            width: 900px;
+            margin: auto;
+            background: #fff;
+            border: 2px solid #000;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+            .header h1 {
+                margin: 0;
+                font-size: 32px;
+            }
+
+            .header p {
+                margin: 3px;
+                font-size: 14px;
+            }
+
+        .details-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+            .details-table td {
+                border: 1px solid #000;
+                padding: 8px;
+                font-size: 14px;
+            }
+
+        .fee-title {
+            text-align: center;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .fee-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+            .fee-table th,
+            .fee-table td {
+                border: 1px solid #000;
+                padding: 10px;
+                text-align: center;
+            }
+
+            .fee-table th {
+                background: #2f4f87;
+                color: white;
+            }
+
+        .grand-total {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 70px;
+        }
+
+        .signature {
+            float: right;
+            text-align: center;
+        }
+
+        .print-btn {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+            .print-btn button {
+                padding: 12px 25px;
+                border: none;
+                background: #2f4f87;
+                color: white;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 16px;
+            }
+
+        @@media print {
+
+            .print-btn {
+                display: none;
+            }
+
+            body {
+                background: white;
+            }
+
+            .receipt {
+                border: none;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="receipt">
+
+        <div class="header">
+            @if (s != null && s.University == "IURaipur")
+            {
+                <h2>The ICFAI University Raipur</h2>
+                <p>NH-53, Raipur-Bhilai Road, Km Stone 20, PO Kumhari, District Durg, Chhattisgarh - 490042.</p>
+            }
+            else
+            {
+                <h2>The ICFAI Foundation of Higher Education</h2>
+                <p>52, Nagarjuna Hills, Punjagutta, Hyderabad, Telangana, 500082</p>
+            }
+            <h4>Fee Receipt</h4>
+
+        </div>
+
+        <table class="details-table">
+
+            <tr>
+
+                <td>
+                    <b>Receipt No :</b>
+                    @s.Id
+                </td>
+
+                <td>
+                    <b>Transaction ID :</b>
+                    @s.TransactionOrder
+                </td>
+
+                <td>
+                    <b>Date :</b>
+                    @(s.TransactionDate.HasValue
+                    ? s.TransactionDate.Value.ToString("dd-MM-yyyy")
+                    : "")
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td colspan="2">
+                    <b>Recipient Name :</b>
+                    @s.Name
+                </td>
+
+                <td>
+                    <b>Enroll No :</b>
+                    @s.EnrollmentNo
+                </td>
+
+            </tr>
+
+            <tr>
+                <td>
+                    <b>Program :</b>
+                    @s.ProgramName
+                </td>
+
+                <td>
+                    <b>Semester :</b>
+                    @s.Semester
+                </td>
+                <td>
+                    <b>Batch :</b>
+
+                </td>
+            </tr>
+
+            <tr>
+
+                <td colspan="3">
+                    <b>Address :</b>
+                    @s.University
+                </td>
+
+            </tr>
+
+        </table>
+
+        <table class="fee-table">
+
+            <thead>
+
+                <tr>
+                    <th>S.No</th>
+                    <th>Fee Particular </th>
+                    <th>Amount</th>
+                    <th>Tax</th>
+                    <th>Total</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                @{
+                    int sno = 1;
+                }
+
+                @foreach (var item in Model)
+                {
+                    <tr>
+
+                        <td>@sno</td>
+
+                        <td>@item.FeeParticular</td>
+
+                        <td>₹ @item.Amount</td>
+
+                        <td>NIL</td>
+
+                        <td>₹ @item.Amount</td>
+
+                    </tr>
+
+                    sno++;
+
+                }
+
+
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3"><span class="total-label"><b>Grand Total</b></span></td>
+                    <td colspan="2">
+                        <div class="total-wrap">
+                            <span class="total-amount"><b>₹ @total</b></span>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="5">
+                        <b>Total Amount Paid:  @ViewBag.AmountInWords Rupees Only/-</b>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+
+
+        <div class="footer">
+
+            <div class="signature">
+                <b>
+                    Authorized By
+                    @if (s != null && s.University == "IURaipur")
+                    {
+                        <p>The ICFAI University Raipur</p>
+                    }
+                    else
+                    {
+                        <p>The ICFAI Foundation of Higher Education</p>
+                    }
+                </b>
+            </div>
+
+        </div>
+
+        <div style="clear:both;"></div>
+
+        <div class="print-btn">
+            <button onclick="window.print()">Print Receipt</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

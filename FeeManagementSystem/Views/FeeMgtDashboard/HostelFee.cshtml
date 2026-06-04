@@ -1,0 +1,336 @@
+﻿@model List<FeeManagementSystem.Models.HostelViewModel>
+
+@{
+    ViewBag.Title = "🎓 Hostel Details Report ";
+    Layout = "~/Views/Shared/ReportLayout.cshtml";
+}
+
+<style>
+    .filter-btn {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+        padding: 6px;
+        min-width: 150px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        background: linear-gradient(135deg,#4b6cb7,#182848);
+        color: white;
+        cursor: pointer;
+    }
+
+
+    .custom-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .custom-table th,
+        .custom-table td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+
+    .table thead th {
+        position: sticky;
+        top: 0;
+        background: #2f4f87;
+        color: white;
+        z-index: 10;
+    }
+
+    .filter-btn {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+        padding: 6px;
+        min-width: 150px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        background: linear-gradient(135deg,#4b6cb7,#182848);
+        color: white;
+        cursor: pointer;
+    }
+    .header {
+        background: linear-gradient(135deg, #4b6cb7, #182848);
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items:flex-start;
+    }
+</style>
+
+@*<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />*@
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+
+<link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.4.1/css/buttons.dataTables.min.css" />
+
+<div class="container-fluid mt-4">
+    <div class="filter-box mb-4">
+
+        @using (Html.BeginForm("HostelFee", "FeeMgtDashboard", FormMethod.Get))
+        {
+            <div class="row">
+
+                <div class="col-md-3">
+                    <label>University</label>
+                    @if (Session["Role"] != null && Session["Role"].ToString() != "SuperAdmin")
+                    {
+                        <input type="text" class="form-control" value="@ViewBag.SelectedUniversity" readonly />
+                        <input type="hidden" name="University" value="@ViewBag.SelectedUniversity" />
+                    }
+                    else
+                    {
+                        @Html.DropDownList("University",
+                            (SelectList)ViewBag.University,
+                            "Select University",
+                            new { @class = "form-control", onchange = "this.form.submit();" })
+                    }
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <label>Hostel</label>
+
+                    <select name="hostel" class="form-control">
+
+                        <option value="">All</option>
+
+                        @foreach (var h in ViewBag.HostelList ?? new List<string>())
+                        {
+                            <option value="@h"
+                                    @(Request["hostel"] == h ? "selected" : "")>
+
+                                @h
+
+                            </option>
+                        }
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <label>Search</label>
+
+                    <input type="text"
+                           name="search"
+                           value="@Request["search"]"
+                           class="form-control" />
+
+                </div>
+
+                <div class="col-md-3 d-flex align-items-end">
+                    <button type="submit" class="filter-btn">Get Details</button>
+                </div>
+
+            </div>
+        }
+
+    </div>
+
+
+    @if (!string.IsNullOrEmpty(Request["university"]) || !string.IsNullOrEmpty(Request["hostel"]) || !string.IsNullOrEmpty(Request["search"]))
+    {
+        <div class="table-responsive">
+
+            <table id="HostelTbl" class="table table-bordered table-clean">
+
+                <thead>
+
+                    <tr>
+                        <th>S.No</th>
+                        <th>Enrollment</th>
+                        <th>Name</th>
+                        <th>University</th>
+                        <th>Hostel</th>
+                        <th>Room</th>
+                        <th>Program</th>
+                        <th>Total Amount</th>
+                        <th>Status</th>
+                        <th>Amount</th>
+                        <th>Alloc Date</th>
+                        <th>Vacate Date</th>
+                        <th>Payment Date</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @if (Model != null && Model.Count > 0)
+                    {
+                        int sno = 1;
+
+                        foreach (var item in Model)
+                        {
+                            <tr>
+
+                                <td>@sno</td>
+
+                                <td>
+                                    <a href="@Url.Action("HostelHistory","FeeMgtDashboard",new { id = item.EnrollmentNo })">
+                                        @item.EnrollmentNo
+                                    </a>
+                                </td>
+
+                                <td>@item.Name</td>
+
+                                <td>@item.University</td>
+
+                                <td>@item.HostelName</td>
+
+                                <td>@item.RoomNo</td>
+
+                                <td>@item.ProgramName</td>
+
+                                <td>@item.TotalAmount</td>
+
+                                <td>@item.TransactionStatus</td>
+
+                                <td>@item.Amount</td>
+
+                                <td>
+                                    @(item.AllocationDate.HasValue
+                            ? item.AllocationDate.Value.ToString("dd-MM-yyyy")
+                            : "")
+                                </td>
+
+                                <td>
+                                    @(item.VacatedDate.HasValue
+                            ? item.VacatedDate.Value.ToString("dd-MM-yyyy")
+                            : "")
+                                </td>
+
+                                <td>
+                                    @(item.PaymentDate.HasValue
+                            ? item.PaymentDate.Value.ToString("dd-MM-yyyy")
+                            : "")
+                                </td>
+
+                            </tr>
+
+                            sno++;
+
+                        }
+                    }
+                </tbody>
+            </table>
+
+        </div>
+    }
+
+</div>
+@section Scripts{
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/dataTables.buttons.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.html5.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $('#HostelTbl').DataTable({
+
+                pageLength: 25,
+                searching: true,
+                paging: true,
+                ordering: true,
+                pagingType: "simple_numbers"
+            });
+        });
+
+        $(document).ready(function () {
+
+            if ($.fn.DataTable.isDataTable('#HostelTbl')) {
+                $('#HostelTbl').DataTable().destroy();
+            }
+
+            $('#HostelTbl').DataTable({
+                pageLength: 25,
+                searching: true,
+                paging: true,
+                ordering: true,
+                pagingType: "simple_numbers",
+
+                dom: 'Bfrtip',
+
+                buttons: [
+                    {
+                        extend: 'excelHtml5',
+                        text: '<i class="fa fa-file-excel"></i> Excel',
+                        className: 'btn btn-success'
+                    },
+                    {
+                        extend: 'pdfHtml5',
+                        text: '<i class="fa fa-file-pdf"></i> PDF',
+                        className: 'btn btn-danger'
+                    },
+                    {
+                        text: '<i class="fa fa-sync"></i>',
+                        className: 'btn btn-secondary',
+                        action: function () {
+                            location.reload();
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+}
+
+
+<style>
+
+    .filter-box {
+        border: 1px solid #ccc;
+        padding: 15px;
+        border-radius: 6px;
+        background: #fafafa;
+    }
+
+    .table-clean th {
+        background-color: black;
+        color: white;
+        text-align: center;
+        border: 1px solid #000;
+    }
+
+    .table-clean td {
+        text-align: center;
+        border: 1px solid #ccc;
+    }
+
+    .table-clean tr {
+        height: 45px;
+    }
+
+    .table-clean th,
+    .table-clean td {
+        width: 120px;
+    }
+</style>
+
+

@@ -1,0 +1,240 @@
+﻿@model IEnumerable<dynamic>
+@using System.Linq
+
+@{
+    ViewBag.Title = "🎓 Student Information";
+    Layout = "~/Views/Shared/ReportLayout.cshtml";
+}
+
+<style>
+    #StudentInfo thead th {
+        position: sticky;
+        top: 0;
+        background: #2f4f87;
+        color: white;
+        z-index: 10;
+    }
+
+    .filter-btn {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+        padding: 6px;
+        min-width: 150px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        background: linear-gradient(135deg,#4b6cb7,#182848);
+        color: white;
+        cursor: pointer;
+        margin-left: 620px;
+    }
+    .header {
+        background: linear-gradient(135deg, #4b6cb7, #182848);
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+</style>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+
+<link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.4.1/css/buttons.dataTables.min.css" />
+
+
+<div class="container-fluid mt-4">
+
+    <div class="card shadow mb-4">
+        <div class="card-body">
+
+            <form method="get">
+
+                <div class="row">
+
+                    <div class="col-md-3">
+                        <label>University</label>
+                        @if (Session["Role"] != null && Session["Role"].ToString() != "SuperAdmin")
+                        {
+                            <input type="text" class="form-control" value="@ViewBag.SelectedUniversity" readonly />
+                            <input type="hidden" name="University" value="@ViewBag.SelectedUniversity" />
+                        }
+                        else
+                        {
+                            @Html.DropDownList("University",
+                                (SelectList)ViewBag.University,
+                                "Select University",
+                                new { @class = "form-control", onchange = "this.form.submit();" })
+                        }
+                    </div>
+
+                    <div class="col-md-3">
+                        <label>Program</label>
+                        @Html.DropDownList("programName",
+                            (ViewBag.ProgramName as SelectList),
+                            "Select Program",
+                            new { @class = "form-control", onchange = "this.form.submit();" })
+                    </div>
+
+                    <div class="col-md-3">
+                        <label>Semester</label>
+                        @Html.DropDownList("Semester",
+                            (ViewBag.Semester as SelectList),
+                            "Select Semester",
+                            new { @class = "form-control", onchange = "this.form.submit();" })
+                    </div>
+
+                    <div class="col-md-3">
+                        <label>Batch</label>
+                        @Html.DropDownList("Batch",
+                            (ViewBag.Batch as SelectList),
+                            "Select Batch",
+                            new { @class = "form-control" })
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-3">
+                    <button class="filter-btn btn-primary">Get Details</button>
+                </div>
+
+            </form>
+
+        </div>
+        <h5 id="filterMessage" style="color:lightslategrey; margin-top:10px; text-align:center;">
+            @ViewBag.FilterMessage
+        </h5>
+    </div>
+
+    <div id="exportButtons" class="mb-3"></div>
+
+    @if (Model != null && Model.Any())
+    {
+        <table id="StudentInfo" class="table table-bordered table-striped">
+
+            <thead class="thead-dark">
+                <tr>
+                    <th>S.No</th>
+                    <th>AppNo</th>
+                    <th>EnrollmentNo</th>
+                    <th>Name</th>
+                    <th>Semester</th>
+                    <th>Gender</th>
+                    <th>Email</th>
+                    <th>Mobile</th>
+                    <th>IsActive</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                @{
+                    int sno = 1;
+                }
+
+                @foreach (var item in Model)
+                {
+                    dynamic data = item;
+                    <tr>
+                        <td>@sno</td>
+                        <td> <a href="@Url.Action("SI", "Account", new { searchValue = item.EnrollmentNo })">@data.AppNo</a></td>
+                        <td><a href="@Url.Action("SI", "Account", new { searchValue = item.EnrollmentNo })">@data.EnrollmentNo</a></td>
+                        <td>@data.Name</td>
+                        <td>@data.Semester</td>
+                        <td>@data.Gender</td>
+                        <td>@data.Email</td>
+                        <td>@data.Mobile</td>
+                        <td>@data.IsActive</td>
+                    </tr>
+
+                    sno++;
+                }
+
+            </tbody>
+
+        </table>
+    }
+    else
+    {
+        <div class="alert alert-info text-center">
+            No records found
+        </div>
+    }
+
+</div>
+
+@section Scripts{
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/dataTables.buttons.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.html5.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+
+
+    <script>
+        $(document).ready(function () {
+            $('#StudentInfo').DataTable({
+
+                pageLength: 25,
+                searching: true,
+                paging: true,
+                ordering: true,
+                pagingType: "simple_numbers"
+            });
+        });
+
+        $(document).ready(function () {
+
+            if ($.fn.DataTable.isDataTable('#StudentInfo')) {
+                $('#StudentInfo').DataTable().destroy();
+            }
+
+            $('#StudentInfo').DataTable({
+                pageLength: 25,
+                searching: true,
+                paging: true,
+                ordering: true,
+                pagingType: "simple_numbers",
+
+                dom: 'Bfrtip',
+
+                buttons: [
+                    {
+                        extend: 'excelHtml5',
+                        text: '<i class="fa fa-file-excel"></i> Excel',
+                        className: 'btn btn-success'
+                    },
+                    {
+                        extend: 'pdfHtml5',
+                        text: '<i class="fa fa-file-pdf"></i> PDF',
+                        className: 'btn btn-danger'
+                    },
+                    {
+                        text: '<i class="fa fa-sync"></i>',
+                        className: 'btn btn-secondary',
+                        action: function () {
+                            location.reload();
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+}

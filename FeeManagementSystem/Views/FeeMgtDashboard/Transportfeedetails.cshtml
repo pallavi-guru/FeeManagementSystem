@@ -1,0 +1,193 @@
+﻿@model FeeManagementSystem.Models.StudentTbl
+
+@{
+    ViewBag.Title = "Student Detail";
+}
+<style>
+    .panel-info {
+        border-radius: 12px;
+        overflow: hidden;
+        border: 1px solid #dcdcdc;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .panel-heading {
+        background: #5bc0de !important;
+        color: #fff !important;
+        font-size: 18px;
+        font-weight: 600;
+        padding: 12px 20px;
+    }
+
+    .panel-body .row {
+        margin-bottom: 15px;
+    }
+
+    .panel-body .col-md-3 {
+        background: #ffffff;
+        padding: 12px 15px;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+
+
+    .panel-body strong {
+        display: flex;
+        font-size: 13px;
+        color: #666;
+        margin-bottom: 5px;
+    }
+
+
+    .panel-body .col-md-3:hover {
+        border-color: #5bc0de;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    table {
+        border-collapse: collapse;
+    }
+
+    tbody tr {
+        line-height: 1;
+        height: auto;
+    }
+
+    td {
+        padding: 4px !important;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .panel-group {
+        width: auto;
+        margin: 0;
+    }
+
+    .panel {
+        width: auto;
+    }
+
+
+    .excel-only {
+        display: none;
+    }
+
+    .header {
+        background: aliceblue;
+        margin-left: 500px;
+        color: black;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+        .header h2 {
+            text-align: center;
+        }
+</style>
+<div class="header">
+
+    <h2><u>Student Detail</u></h2>
+
+    <button class="btn btn-secondary" onclick="window.history.back();">
+        ← Back
+    </button>
+
+</div>
+
+<div class="panel-body">
+    @if (ViewBag.Students != null)
+    {
+        var student = ViewBag.Students;
+        var column = new[] { "AppNo", "EnrollmentNo", "Name", "Gender", "Email", "Mobile", "DOB", "ProgramName", "Batch", "Semester", "FatherName", "MotherName" };
+        <div class="table-responsive">
+
+            <div class="panel-heading" style="margin-left:15px">
+                Student Information
+
+            </div>
+            <div class="panel-body" style="overflow-x:auto">
+
+                @{
+                    var Columns = column.Where(col =>
+                    {
+                        var prop = student.GetType().GetProperty(col);
+                        var val = prop?.GetValue(student);
+                        return val != null && val.ToString() != "";
+                    }).ToList();
+                }
+
+
+                <div class="table-responsive" style="margin-left:15px">
+                    <table class="table table-bordered mt-3">
+                        <tr>
+                            @foreach (var col in Columns)
+                            {
+                                <th>@col</th>
+                            }
+                        </tr>
+                        <tr>
+                            @foreach (var col in Columns)
+                            {
+
+                                var prop = student.GetType().GetProperty(col);
+                                var value = prop != null ? prop.GetValue(student) : "";
+
+                                <td>@value</td>
+
+                            }
+                        </tr>
+                    </table>
+
+                </div>
+            </div>
+            <div class="panel-heading" style="margin-left:15px">
+                <h4>Transport Details</h4>
+            </div>
+            @if (ViewBag.TransportList != null && ViewBag.TransportList.Count > 0)
+            {
+                <div class="table-responsive" style=" margin-left:20px">
+                    <table class="table table-bordered mt-3">
+                        <tr>
+                            <th>University</th>
+                            <th>Route</th>
+                            <th>Boarding Point</th>
+                            <th>Period</th>
+                        </tr>
+
+                        @foreach (var item in ViewBag.TransportList)
+                        {
+                            <tr>
+                                <td>@item.University</td>
+                                <td>@item.RouteName</td>
+                                <td>@item.BoardingPoint</td>
+                                <td>@item.Period</td>
+                            </tr>
+                        }
+                    </table>
+
+                </div>}
+        </div>
+    }
+    else
+    {
+        <p>No Detail Found</p>
+
+    }
+</div>
+
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.min.js"></script>
+

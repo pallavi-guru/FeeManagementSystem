@@ -1,0 +1,90 @@
+﻿@{
+    ViewBag.Title = "Login";
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+        font-family: Arial;
+    }
+
+    .login-container {
+        width: 350px;
+        margin: 100px auto;
+    }
+
+    .login-card {
+        background: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+        .login-card h2 {
+            margin-bottom: 20px;
+        }
+
+    .input-group {
+        margin-bottom: 15px;
+    }
+
+        .input-group input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+    .login-btn {
+        width: 100%;
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+        .login-btn:hover {
+            background: #0056b3;
+        }
+
+    .error {
+        color: red;
+        margin-top: 10px;
+    }
+</style>
+
+<div class="login-container">
+    <div class="login-card">
+        <h2>Login</h2>
+
+        @using (Html.BeginForm("Login", "Account", FormMethod.Post))
+        {
+            <div class="input-group">
+                <label> 👤 User</label>
+                <input type="text" name="Username" placeholder="EmployeeID/Email/Role" required />
+            </div>
+
+            <div class="input-group">
+                <label> 🔒 Password</label>
+                <input type="password" name="Password" placeholder="Password" required />
+
+                <div style="margin-top:10px;">
+                    <a href="@Url.Action("ForgotPassword", "Account")">Forgot Password?</a>
+                </div>
+            </div>
+
+
+            <button type="submit" class="login-btn">Login</button>
+
+            if (ViewBag.Error != null)
+            {
+                <div class="error">@ViewBag.Error</div>
+            }
+        }
+    </div>
+
+
+</div>

@@ -1,0 +1,426 @@
+﻿@*@model IEnumerable<FeeManagementReportDashBoard.Models.tblCBPTransportFeeCollection>*@
+
+@{
+    ViewBag.Title = "🎓 Transport Fee Report ";
+    Layout = "~/Views/Shared/ReportLayout.cshtml";
+}
+<style>
+    .header {
+        background: linear-gradient(135deg, #4b6cb7, #182848);
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+</style>
+
+<form method="get" class="mb-3 mt-5">
+    
+    <div class="row">
+        <div class="col-md-2">
+
+            @if (Session["Role"] != null && Session["Role"].ToString() != "SuperAdmin")
+            {
+                <input type="text" class="form-control" value="@ViewBag.SelectedUniversity" readonly />
+                <input type="hidden" name="University" value="@ViewBag.SelectedUniversity" />
+            }
+
+        </div>
+        <div class="col-md-2">
+            <select name="Period" class="form-select" onchange="submitPeriod(this)">
+                <option value="" hidden>Select Peroid </option>
+
+
+                @foreach (var p in ViewBag.Period)
+                {
+                    <option value="@p" @(p == ViewBag.SelectedPeriod ? "selected" : "")>
+                        @($"{p}")
+                    </option>
+
+                }
+            </select>
+        </div>
+        <div class="col-md-2">
+            <select name="RouteName" class="form-select" onchange="resetRouteAndSubmit(this.form)">
+                <option value="" hidden>Select Route</option>
+
+                @foreach (var route in ViewBag.routes)
+                {
+                    <option value="@route" @(route == ViewBag.SelectedRoute ? "selected" : "")>
+                        @($" {route}")
+                    </option>
+                }
+            </select>
+        </div>
+
+        <div class="col-md-2">
+            <select name="BoardingPoint" class="form-select">
+                <option value="">Select Boarding Point</option>
+
+                @foreach (var point in ViewBag.boarding)
+                {
+                    <option value="@point" @(point == ViewBag.SelectedBoarding ? "selected" : "")>
+                        @point
+                    </option>
+                }
+            </select>
+        </div>
+
+
+        @*<div class="col-md-2">
+                <div class="card text-white bg-black">
+                    <div class="card-body text-center">
+                        <h6>FeePaid Students</h6>
+                        <h3>@ViewBag.Unpaidstudents</h3>
+                    </div>
+                </div>
+            </div>*@
+
+
+
+        <div class="col-md-1">
+            <input type="submit" name="search" value="Search" class="btn btn-primary" />
+        </div>
+
+
+        <div class="col-md-1">
+            <a href="@Url.Action("TransportFee")" class="btn btn-secondary">Reset</a>
+        </div>
+        <div class=" col-md-1">
+            <div class="dropdown">
+                <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                    Download
+                </button>
+
+                <ul class="dropdown-menu">
+                    <li>
+                        <button class="dropdown-item text-success fw-bold" id="downloadExcel">Download Excel</button>
+                    </li>
+                    <li>
+                        <button class="dropdown-item text-danger fw-bold" id="downloadPDF">Download PDF</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    @if (!string.IsNullOrEmpty(Request["search"]))
+    {
+        if (!string.IsNullOrEmpty(ViewBag.SelectedPeriod))
+        {
+            <h5><b>Period :</b> @ViewBag.SelectedPeriod</h5>
+        }
+
+        if (!string.IsNullOrEmpty(ViewBag.SelectedUniversity))
+        {
+            <h5><b>University :</b> @ViewBag.SelectedUniversity</h5>
+        }
+
+        if (!string.IsNullOrEmpty(ViewBag.SelectedRoute))
+        {
+            <h5><b>Route Name :</b> @ViewBag.SelectedRoute</h5>
+        }
+
+        if (!string.IsNullOrEmpty(ViewBag.SelectedBoarding))
+        {
+            <h5><b>Boarding Point :</b> @ViewBag.SelectedBoarding</h5>
+        }
+        <table id="reportTable" class="table table-bordered table-striped mt-3">
+            <thead class="table-dark">
+                <tr>
+
+
+                    <th>S.no</th>
+                    <th>Enrollment Number</th>
+                    <th>Boarding Point</th>
+                    <th>Period</th>
+                    <th>Semester</th>
+                    <th>Amount</th>
+                    <th>Payment Status</th>
+                    <th>Payment Mode</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @{
+                    int serialNo = 1;
+                }@foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@serialNo</td>
+                        <td>
+                            <a href="@Url.Action("Transportfeedetails", "FeeMgtDashBoard", new
+                                {
+                                    enrolNo = item.Enrolno,
+                                    university = ViewBag.SelectedUniversity,
+                                    routeName = ViewBag.SelectedRoute,
+                                    boardingPoint = ViewBag.SelectedBoarding,
+                                    period = ViewBag.SelectedPeriod
+                                })"
+                               class="btn btn-sm btn-link">
+                                @item.Enrolno
+                            </a>
+                        </td>
+                        <td>@item.BoardingPoint</td>
+                        <td>@item.Period</td>
+                        <td>@item.Semester</td>
+                        <td>@item.TrAmount</td>
+                        <td>@item.TrStatus</td>
+                        <td>@item.Mode</td>
+
+                    </tr>
+                    serialNo++;
+                }
+            </tbody>
+        </table>
+    }
+
+    else if (ViewBag.Routenames != null)
+    {
+        <h5> <b> Period:</b>@ViewBag.SelectedPeriod</h5>
+        <h5><b>University : </b> @ViewBag.SelectedUniversity</h5>
+        <table id="reportTableRoute" class="table table-bordered table-striped mt-3">
+            <thead class="table-dark">
+                <tr>
+                    <th>S.no</th>
+                    <th>Route</th>
+                    <th>Boarding Point</th>
+                    <th>No.of students</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @{
+                    int sno10 = 1;
+                }
+
+                @foreach (var item in (List<FeeManagementSystem.Models.RouteBoardingVM>)ViewBag.Routenames)
+                {
+                    <tr>
+                        <td>@sno10</td>
+                        <td>@item.RouteName</td>
+                        <td>@item.BoardingPoint</td>
+                        <td>@item.StudentCount</td>
+                    </tr>
+                    sno10++;
+                }
+
+            </tbody>
+        </table>
+    }
+    else if (ViewBag.BoardingSummary != null)
+    {
+        <h5> <b> Period:</b>@ViewBag.SelectedPeriod</h5>
+        <h5><b>University : </b> @ViewBag.SelectedUniversity   </h5>
+
+        <h5>
+            <b>Route Name : </b> @ViewBag.SelectedRoute
+        </h5>
+
+        <table id="reportTableBoarding" class="table table-bordered table-striped mt-3">
+            <thead class="table-dark">
+                <tr>
+                    <th>S.no</th>
+                    <th>Boarding Point</th>
+                    <th>No.of students</th>
+                    <th>View Detail</th>
+
+                </tr>
+            </thead>
+
+            <tbody>
+                @{
+                    int sno10 = 1;
+                }
+
+
+                @foreach (var item in (List<FeeManagementSystem.Models.BoardingSummaryVM>)ViewBag.BoardingSummary)
+                {
+                    <tr>
+                        <td>@sno10</td>
+                        <td>@item.BoardingPoint</td>
+                        <td>@item.StudentCount</td>
+                        <td>
+                            <a href="@Url.Action("TransportView", "FeeMgtDashboard", new
+                                {
+                                    university = ViewBag.SelectedUniversity,
+                                    routeName = ViewBag.SelectedRoute,
+                                    boardingPoint = item.BoardingPoint,
+                                    period = ViewBag.SelectedPeriod
+                                })"
+                               class="btn btn-sm btn-link">
+                                View
+                            </a>
+                        </td>
+                    </tr>
+                    sno10++;
+                }
+            </tbody>
+        </table>
+    }
+
+</form>
+@if (!string.IsNullOrEmpty(Request["search"]))
+{
+    <div style="font-weight:bold;margin-top:10px;">
+        Total Amount (This Page): <span id="pageTotal"></span>
+    </div>}
+@section Scripts{
+
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/v/bs5/dt-1.13.6/b-2.4.1/jszip-3.10.1/datatables.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.5.29/dist/jspdf.plugin.autotable.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function resetOnUniversityChange(el) {
+
+            const university = el.value;
+
+
+            const period =
+                document.querySelector('[name="Period"]')?.value || '';
+
+            window.location =
+                '?University=' + encodeURIComponent(university) +
+                '&Period=' + encodeURIComponent(period);
+        }
+    </script>
+    <script>
+        function submitPeriod(el) {
+
+            const period = el.value;
+
+            const university =
+                document.querySelector('[name="University"]')?.value || '';
+
+            const route =
+                document.querySelector('[name="RouteName"]')?.value || '';
+
+            const boarding =
+                document.querySelector('[name="BoardingPoint"]')?.value || '';
+
+            window.location =
+                '?Period=' + encodeURIComponent(period) +
+                '&University=' + encodeURIComponent(university) +
+                '&RouteName=' + encodeURIComponent(route) +
+                '&BoardingPoint=' + encodeURIComponent(boarding);
+        }
+    </script>
+    <script>
+        function initAllTables() {
+
+            ['#reportTable', '#reportTableRoute', '#reportTableBoarding'].forEach(id => {
+
+                if ($(id).length) {
+
+                    if ($.fn.DataTable.isDataTable(id)) {
+                        $(id).DataTable().destroy();
+                    }
+
+                    $(id).DataTable({
+                        pageLength: 25,
+                        searching: true,
+                        paging: true,
+                        ordering: true
+                    });
+                }
+            });
+        }
+
+        $(document).ready(function () {
+            setTimeout(initAllTables, 100);
+        });
+
+    </script>
+    <script>
+        function resetRouteAndSubmit(form) {
+
+            // clear Boarding Point
+            const boardingDropdown =
+                form.querySelector('select[name="BoardingPoint"]');
+
+            if (boardingDropdown) {
+                boardingDropdown.selectedIndex = 0;
+            }
+
+            form.submit();
+        }
+    </script>
+    <script src="~/Scripts/table2excel.js"></script>
+    <script>
+
+        document.getElementById("downloadExcel").onclick = function () {
+
+            var table = "<table border = '1'>" + document.getElementById("reportTable").innerHTML + "</table>";
+            var html = "<html><head><meta charset='UTF-8'></head><body>" + table + "</body></html>";
+
+
+            var url = 'data:application/vnd.ms-excel,' + encodeURIComponent(table);
+
+            var link = document.createElement("a");
+            link.href = url;
+            link.download = "TransportFeeDetailsReport.xls";
+
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        };</script>
+    <script>
+
+        $(document).ready(function () {
+
+            $("#downloadPDF").click(function () {
+
+                const { jsPDF } = window.jspdf;
+
+                var doc = new jsPDF();
+
+                doc.autoTable({
+                    html: '#reportTable',
+                    startY: 10,
+                    margin: {
+                        left: 15,
+                        right: 15
+                    },
+                    theme: 'grid',
+                    styles: {
+                        lineWidth: 0.5
+                    },
+                    margin: {
+                        left: 10,
+                        right: 10
+                    },
+                    headStyles: {
+                        fillColor: [255, 255, 255],
+                        textColor: [0, 0, 0]
+                    },
+                    columnStyles: {
+                        0: { cellWidth: 13 },
+                        1: { cellWidth: 35 },
+                        3: { cellWidth: 20 },
+                        2: { cellWidth: 25 },
+                        4: { cellWidth: 20 },
+                        5: { cellWidth: 20 },
+                        6: { cellWidth: 20 },
+                        7: { cellWidth: 20 },
+                    }
+                });
+
+                doc.save("TransportFeeReport.pdf");
+
+            });
+
+        });
+
+    </script>
+}
+

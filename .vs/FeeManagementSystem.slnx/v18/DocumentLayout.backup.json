@@ -1,0 +1,723 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\controllers\\feemgtdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\controllers\\feemgtdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\feedetailsreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\feedetailsreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\account\\feereceipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\account\\feereceipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\models\\feedb.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\models\\feedb.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\transportfeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\transportfeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\messfee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\messfee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\transportfee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\transportfee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\powerbireport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\powerbireport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\hostelfee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\hostelfee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\shared\\messlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\shared\\messlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\hostelhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\hostelhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\messreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\messreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\controllers\\messdb.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\controllers\\messdb.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\controllers\\messreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\controllers\\messreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\stddetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\stddetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\transportview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\transportview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\requests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\requests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\models\\transportclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\models\\transportclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\models\\feereceiptvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\models\\feereceiptvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\models\\logevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\models\\logevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\models\\hostelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\models\\hostelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\models\\feedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\models\\feedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\studenthistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\studenthistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\messfeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\messfeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\hosteldetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\hosteldetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\hosteladmindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\hosteladmindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\shared\\reportlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\shared\\reportlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\wardendashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\wardendashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\changemessrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\changemessrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\feemgtdashboard\\changemess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\feemgtdashboard\\changemess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\account\\si.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\account\\si.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\account\\studentdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\account\\studentdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\account\\verifyotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\account\\verifyotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|c:\\users\\palla\\source\\repos\\feemanagementsystem\\feemanagementsystem\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BCEE93AA-47E6-42B9-B8AD-692B7E2E2B74}|FeeManagementSystem\\FeeManagementSystem.csproj|solutionrelative:feemanagementsystem\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAMwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:37:50.069Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FeeMgtDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\FeeMgtDashboardController.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Controllers\\FeeMgtDashboardController.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\FeeMgtDashboardController.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Controllers\\FeeMgtDashboardController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:56:40.932Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAowD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:22:24.422Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeeReceipt.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\FeeReceipt.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Account\\FeeReceipt.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\FeeReceipt.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Account\\FeeReceipt.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T09:34:08.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Transportfeedetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\Transportfeedetails.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\Transportfeedetails.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\Transportfeedetails.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\Transportfeedetails.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAALMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:01:27.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentInfo.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentInfo.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentInfo.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentInfo.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:57:05.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FeeDetailsReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\FeeDetailsReport.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\FeeDetailsReport.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\FeeDetailsReport.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\FeeDetailsReport.cshtml",
+              "ViewState": "AgIAAJwBAAAAAAAAAAAowPcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:58:34.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MessFee.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\MessFee.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\MessFee.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\MessFee.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\MessFee.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAIAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:04:12.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FeeDB.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\FeeDB.edmx",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Models\\FeeDB.edmx",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\FeeDB.edmx [Diagram1]",
+              "RelativeToolTip": "FeeManagementSystem\\Models\\FeeDB.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-04T06:51:47.303Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TransportFee.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportFee.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportFee.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportFee.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportFee.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:59:39.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PowerBIReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\PowerBIReport.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\PowerBIReport.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\PowerBIReport.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\PowerBIReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:20:45.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HostelFee.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelFee.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelFee.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelFee.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelFee.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:07:39.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HostelHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelHistory.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelHistory.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelHistory.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelHistory.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwBwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:08:59.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MessReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\MessReport.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\MessReport.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\MessReport.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\MessReport.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:11:11.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "messreport.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\messreport.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Controllers\\messreport.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\messreport.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Controllers\\messreport.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:00:05.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "messLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Shared\\messLayout.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Shared\\messLayout.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Shared\\messLayout.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Shared\\messLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T07:12:22.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MessDB.Context.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\MessDB.Context.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Controllers\\MessDB.Context.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\MessDB.Context.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Controllers\\MessDB.Context.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:35:26.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StdDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\StdDetail.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\StdDetail.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\StdDetail.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\StdDetail.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:02:18.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:56:10.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TransportView.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportView.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportView.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportView.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\TransportView.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAhwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:00:40.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Requests.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\Requests.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\Requests.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\Requests.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\Requests.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:15:53.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TransportClass.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\TransportClass.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Models\\TransportClass.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\TransportClass.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Models\\TransportClass.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:29:35.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FeeReceiptVM.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\FeeReceiptVM.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Models\\FeeReceiptVM.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\FeeReceiptVM.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Models\\FeeReceiptVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:25:31.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LogEvents.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\LogEvents.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Models\\LogEvents.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\LogEvents.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Models\\LogEvents.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAB8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:23:02.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HostelViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\HostelViewModel.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Models\\HostelViewModel.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\HostelViewModel.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Models\\HostelViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:03:57.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FeeDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\FeeDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Models\\FeeDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Models\\FeeDetailsViewModel.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Models\\FeeDetailsViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:58:21.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StudentHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentHistory.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentHistory.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentHistory.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\StudentHistory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:17:09.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FeeManagementSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:55:02.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "messfeedetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\messfeedetails.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\messfeedetails.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\messfeedetails.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\messfeedetails.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:06:51.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HostelDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelDetails.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelDetails.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelDetails.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelDetails.cshtml",
+              "ViewState": "AgIAALMAAAAAAAAAAAAowMQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:09:13.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HostelAdminDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelAdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelAdminDashboard.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelAdminDashboard.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\HostelAdminDashboard.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAowMMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:19:36.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WardenDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\WardenDashboard.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\WardenDashboard.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\WardenDashboard.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\WardenDashboard.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:18:27.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReportLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Shared\\ReportLayout.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Shared\\ReportLayout.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Shared\\ReportLayout.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Shared\\ReportLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:25:23.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:25:39.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ChangeMessRequest.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMessRequest.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMessRequest.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMessRequest.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMessRequest.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:15:14.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChangeMess.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMess.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMess.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMess.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\FeeMgtDashboard\\ChangeMess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:13:06.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SI.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\SI.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Account\\SI.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\SI.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Account\\SI.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:48:23.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "StudentDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\StudentDetail.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Account\\StudentDetail.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\StudentDetail.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Account\\StudentDetail.cshtml",
+              "ViewState": "AgIAAKcBAAAAAAAAAAAAAMEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:46:21.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:39:18.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAFoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:44:54.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "VerifyOtp.cshtml",
+              "DocumentMoniker": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\VerifyOtp.cshtml",
+              "RelativeDocumentMoniker": "FeeManagementSystem\\Views\\Account\\VerifyOtp.cshtml",
+              "ToolTip": "C:\\Users\\palla\\source\\repos\\FeeManagementSystem\\FeeManagementSystem\\Views\\Account\\VerifyOtp.cshtml",
+              "RelativeToolTip": "FeeManagementSystem\\Views\\Account\\VerifyOtp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T04:44:32.621Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

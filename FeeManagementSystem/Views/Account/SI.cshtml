@@ -1,0 +1,104 @@
+﻿@{
+    ViewBag.Title = "Student Details";
+}
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .header-title {
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        margin: 20px 0;
+    }
+
+    .card {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+        overflow: hidden;
+    }
+
+    .card-header {
+        background: #5bc0de;
+        color: white;
+        padding: 12px 20px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .table th {
+        background: #f1f1f1;
+    }
+
+    .btn-back {
+        float: right;
+        margin: 10px;
+    }
+
+    .semester-box {
+        margin-top: 15px;
+    }
+</style>
+
+<div class="container">
+
+
+    <div class="header-title">
+        Student Details
+        <a href="javascript:void(0);" onclick="goBack()" class="btn btn-success btn-back">
+            ← Back
+        </a>
+    </div>
+
+    @if (ViewBag.Studentdetails != null)
+    {
+        var s = ViewBag.Studentdetails;
+
+        <!-- STUDENT INFO -->
+        <div class="card">
+            <div class="card-header">Student Information</div>
+            <div class="table-responsive">
+                <table class="table table-bordered mt-3">
+                    <tr>
+                        <th>AppNo</th>
+                        <th>EnrollmentNo</th>
+                        <th>Name</th>
+                        <th>Gender</th>
+                        <th>Email</th>
+                        <th>Mobile</th>
+                        <th>Program</th>
+                        <th>Batch</th>
+                        <th>Semester</th>
+                    </tr>
+                    <tr>
+                        <td>@s.AppNo</td>
+                        <td>@s.EnrollmentNo</td>
+                        <td>@s.Name</td>
+                        <td>@s.Gender</td>
+                        <td>@s.Email</td>
+                        <td>@s.Mobile</td>
+                        <td>@s.ProgramName</td>
+                        <td>@s.Batch</td>
+                        <td>@s.Semester</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    }
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+    function goBack() {
+        window.history.back();
+    }
+</script>
+

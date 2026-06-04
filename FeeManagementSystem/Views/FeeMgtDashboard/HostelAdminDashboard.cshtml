@@ -1,0 +1,451 @@
+﻿
+@{
+    ViewBag.Title = "HostelAdminDashboard";
+
+}
+
+
+<style>
+    .header {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        margin-bottom: 50px;
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .report-title {
+        text-align: center;
+        color: #3d7ebf;
+        padding-top: 10px;
+        margin-bottom: 25px;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: 'Nunito', sans-serif;
+        background-color: #f4f6f9;
+        color: #333;
+    }
+
+    .breadcrumb-nav {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+        color: #777;
+        padding: 16px 24px 0;
+    }
+
+        .breadcrumb-nav a {
+            color: #777;
+            text-decoration: none;
+        }
+
+            .breadcrumb-nav a:hover {
+                text-decoration: underline;
+            }
+
+        .breadcrumb-nav .home-icon {
+            width: 16px;
+            height: 16px;
+            opacity: 0.6;
+        }
+
+        .breadcrumb-nav .separator {
+            color: #bbb;
+        }
+
+        .breadcrumb-nav .current {
+            color: #444;
+            font-weight: 600;
+        }
+
+    .page-title {
+        font-size: 26px;
+        font-weight: 800;
+        color: #1a1a2e;
+        padding: 12px 24px 16px;
+        text-align: center;
+    }
+
+    .dashboard-container {
+        padding: 0 24px 32px;
+        display: list-item;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .filter-bar {
+        background: #fff;
+        border-radius: 10px;
+        padding: 16px 20px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 24px;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+        flex-wrap: wrap;
+    }
+
+        .filter-bar label {
+            font-size: 14px;
+            font-weight: 700;
+            color: #444;
+            white-space: nowrap;
+        }
+
+    .date-input-wrapper {
+        position: relative;
+        flex: 1;
+        min-width: 160px;
+        max-width: 220px;
+    }
+
+        .date-input-wrapper input[type="date"] {
+            width: 100%;
+            padding: 8px 36px 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font-size: 13px;
+            font-family: 'Nunito', sans-serif;
+            color: #888;
+            background: #fafafa;
+            outline: none;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+            .date-input-wrapper input[type="date"]:focus {
+                border-color: #1a8a6e;
+            }
+
+        .date-input-wrapper .calendar-icon {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #aaa;
+            pointer-events: none;
+            font-size: 14px;
+        }
+
+    .filter-bar select {
+        flex: 1;
+        min-width: 140px;
+        max-width: 200px;
+        padding: 8px 12px;
+        border: 1px solid #ddd;
+        border-radius: 7px;
+        font-size: 13px;
+        font-family: 'Nunito', sans-serif;
+        color: #888;
+        background: #fafafa;
+        outline: none;
+        cursor: pointer;
+    }
+
+    .btn-generate {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        background: #1a8a6e;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 9px 20px;
+        font-size: 14px;
+        font-weight: 700;
+        font-family: 'Nunito', sans-serif;
+        cursor: pointer;
+        transition: background 0.2s, transform 0.1s;
+        white-space: nowrap;
+    }
+
+        .btn-generate:hover {
+            background: #157a60;
+            transform: translateY(-1px);
+        }
+
+        .btn-generate svg {
+            width: 15px;
+            height: 15px;
+        }
+
+    .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    @@media (max-width: 900px) {
+        .cards-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @@media (max-width: 580px) {
+        .cards-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .report-card {
+        background: #fff;
+        border-radius: 12px;
+        border-top: 4px solid;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        transition: transform 0.2s, box-shadow 0.2s;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .report-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.10);
+        }
+
+
+        .report-card.teal {
+            border-top-color: #1a8a6e;
+        }
+
+        .report-card.orange {
+            border-top-color: #f0882b;
+        }
+
+        .report-card.purple {
+            border-top-color: #7c5cbf;
+        }
+
+        .report-card.green {
+            border-top-color: #3aaa6a;
+        }
+
+        .report-card.amber {
+            border-top-color: #e8a020;
+        }
+
+        .report-card.blue {
+            border-top-color: #3d7ebf;
+        }
+
+    .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 12px;
+    }
+
+    .card-title {
+        font-size: 17px;
+        font-weight: 800;
+    }
+
+    .report-card.teal .card-title {
+        color: #1a8a6e;
+    }
+
+    .report-card.orange .card-title {
+        color: #f0882b;
+    }
+
+    .report-card.purple .card-title {
+        color: #7c5cbf;
+    }
+
+    .report-card.green .card-title {
+        color: #3aaa6a;
+    }
+
+    .report-card.aqua .card-title {
+        color: #10f5d6e7;
+    }
+
+    .report-card.amber .card-title {
+        color: #e8a020;
+    }
+
+    .report-card.blue .card-title {
+        color: #3d7ebf;
+    }
+
+    .card-icon {
+        width: 70px;
+        height: 70px;
+        flex-shrink: 0;
+        object-fit: contain;
+    }
+
+    .card-description {
+        font-size: 13px;
+        color: #666;
+        line-height: 1.6;
+        flex: 1;
+        margin-bottom: 16px;
+    }
+
+    .card-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .check-icon {
+        font-size: 18px;
+        opacity: 0.5;
+    }
+
+    .report-card.teal .check-icon {
+        color: #1a8a6e;
+    }
+
+    .report-card.orange .check-icon {
+        color: #f0882b;
+    }
+
+    .report-card.purple .check-icon {
+        color: #7c5cbf;
+    }
+
+    .report-card.green .check-icon {
+        color: #3aaa6a;
+    }
+
+    .report-card.amber .check-icon {
+        color: #e8a020;
+    }
+
+    .report-card.blue .check-icon {
+        color: #3d7ebf;
+    }
+
+    .report-card.aqua .check-icon {
+        color: #10f5d6e7;
+    }
+
+    .btn-view {
+        display: inline-block;
+        padding: 8px 18px;
+        border-radius: 7px;
+        font-size: 13px;
+        font-weight: 700;
+        font-family: 'Nunito', sans-serif;
+        color: #fff;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: opacity 0.2s, transform 0.1s;
+    }
+
+        .btn-view:hover {
+            opacity: 0.88;
+            transform: translateY(-1px);
+        }
+
+    .report-card.teal .btn-view {
+        background: #1a8a6e;
+    }
+
+    .report-card.orange .btn-view {
+        background: #f0882b;
+    }
+
+    .report-card.purple .btn-view {
+        background: #7c5cbf;
+    }
+
+    .report-card.green .btn-view {
+        background: #3aaa6a;
+    }
+
+    .report-card.amber .btn-view {
+        background: #e8a020;
+    }
+
+    .report-card.blue .btn-view {
+        background: #3d7ebf;
+    }
+
+    .report-card.aqua .btn-view {
+        background: #10f5d6e7;
+    }
+
+    .page-footer {
+        text-align: left;
+        padding: 16px 24px;
+        font-size: 12px;
+        color: #aaa;
+    }
+</style>
+
+<div class="header">
+    <h1>Hostel Admin Dashboard</h1>
+    <a href="@Url.Action("Login","Account")" class="btn btn-primary" style="margin-left:320px">
+        Back
+    </a>
+</div>
+
+<div class="dashboard-container">
+
+    <div class="cards-grid">
+
+        <div class="report-card purple">
+            <div class="card-header">
+                <h3 class="card-title">Hostel Fee</h3>
+                <img class="card-icon"
+                     src="https://img.icons8.com/color/96/home.png"
+                     alt="Hostel Fee Icon" />
+            </div>
+            <p class="card-description">
+                Track hostel fee payments for students who availed hostel facilities.
+            </p>
+            <div class="card-footer">
+                <span class="check-icon">✔</span>
+                <a href="@Url.Action("HostelFee", "FeeMgtDashboard")" class="btn-view">View Report</a>
+            </div>
+        </div>
+
+        <div class="report-card green">
+            <div class="card-header">
+                <h3 class="card-title">Mess Fee</h3>
+                <img class="card-icon"
+                     src="https://img.icons8.com/color/96/dining-room.png"
+                     alt="Mess Fee Icon" />
+            </div>
+            <p class="card-description">
+                Monitor mess fee charges for students taking mess services in the hostel.
+            </p>
+            <div class="card-footer">
+                <span class="check-icon">✔</span>
+                <a href="@Url.Action("MessFee", "FeeMgtDashboard")" class="btn-view">View Report</a>
+            </div>
+        </div>
+
+        <div class="report-card aqua">
+            <div class="card-header">
+                <h3 class="card-title">Mess Daily Report of March</h3>
+                <img class="card-icon"
+                     src="https://img.icons8.com/color/96/salad.png"
+                     alt="Food Icon" />
+            </div>
+            <p class="card-description">
+                Mess Food Routine for students taking mess services in the hostel.
+            </p>
+            <div class="card-footer">
+                <span class="check-icon">✔</span>
+                <a href="@Url.Action("messReport", "FeeMgtDashboard")" class="btn-view">View Report</a>
+            </div>
+        </div>
+    </div>
+</div>

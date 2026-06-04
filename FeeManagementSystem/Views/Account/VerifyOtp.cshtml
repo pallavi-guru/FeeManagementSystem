@@ -1,0 +1,18 @@
+﻿@{
+    ViewBag.Title = "Verify OTP";
+}
+<div class="card">
+    <h2>Verify OTP</h2>
+
+    @using (Html.BeginForm("VerifyOtp", "Account", FormMethod.Post))
+    {
+        <input type="number" name="otp" placeholder="Enter OTP" required />
+
+        <button type="submit">Verify</button>
+
+        if (ViewBag.Error != null)
+        {
+            <div style="color:red">@ViewBag.Error</div>
+        }
+    }
+</div>

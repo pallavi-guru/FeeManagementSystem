@@ -1,0 +1,336 @@
+﻿@model IEnumerable<FeeManagementSystem.Models.MessViewModel>
+@{
+    ViewBag.Title = " 🧾 Mess Fee Collection";
+    Layout = "~/Views/Shared/ReportLayout.cshtml";
+}
+
+<style>
+    .filter-btn {
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+        padding: 6px;
+        min-width: 150px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        background: linear-gradient(135deg,#4b6cb7,#182848);
+        color: white;
+        cursor: pointer;
+        margin-left: 620px;
+    }
+
+    .summary-container {
+        display: none;
+        gap: 25px;
+        margin: 25px 0;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1;
+        min-width: 220px;
+        padding: 25px;
+        border-radius: 10px;
+        color: #fff;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .green {
+        background: linear-gradient(135deg,#43cea2,#185a9d);
+    }
+
+    .red {
+        background: linear-gradient(135deg,#ffb347,#ff7a18);
+    }
+
+    .blue {
+        background: linear-gradient(135deg,#36d1dc,#5b86e5);
+    }
+
+    .gray {
+        background: linear-gradient(135deg,#757f9a,#d7dde8);
+        color: #000;
+    }
+
+    .custom-table th,
+    .custom-table td {
+        border: 1px solid #ccc;
+        padding: 8px;
+        text-align: left;
+    }
+
+    .top-section {
+        position: sticky;
+        top: 0;
+        background: #f2f4f7;
+        z-index: 1000;
+        padding-bottom: 10px;
+    }
+
+    .report-title {
+        text-align: center;
+        color: black;
+        padding-top: 10px;
+    }
+
+    .table-container {
+        max-height: 500px;
+        overflow-y: auto;
+    }
+
+    #tblMessDetails thead th {
+        position: sticky;
+        top: 0;
+        background: #2f4f87;
+        color: white;
+        z-index: 10;
+    }
+
+    .custom-table th,
+    .custom-table td {
+        padding: 1px;
+        border: 1px solid #ddd;
+        text-align: center;
+    }
+
+
+    tfoot tr {
+        background: #4b6cb7;
+        padding: 1px;
+        border: 1px solid #ddd;
+        text-align: center;
+    }
+
+    #tblMessDetails tr td {
+        text-align: left;
+        border-collapse: collapse;
+        min-width: 5px;
+        vertical-align: middle;
+    }
+
+    tfoot td {
+        padding: 1rem 1rem;
+    }
+
+    .total-label::before {
+        content: '💰';
+        font-size: 1.5rem;
+    }
+    .header {
+        background: linear-gradient(135deg, #4b6cb7, #182848);
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+</style>
+
+
+<div class="card-body">
+    <form method="get">
+        <div class="row">
+
+            <div class="col-md-3">
+                <label>University</label>
+                @if (Session["Role"] != null && Session["Role"].ToString() != "SuperAdmin")
+                {
+                    <input type="text" class="form-control" value="@ViewBag.SelectedUniversity" readonly />
+                    <input type="hidden" name="University" value="@ViewBag.SelectedUniversity" />
+                }
+                else
+                {
+                    @Html.DropDownList("University",
+                        (SelectList)ViewBag.University,
+                        "Select University",
+                        new { @class = "form-control", onchange = "this.form.submit();" })
+                }
+
+            </div>
+
+            <div class="col-md-3">
+                <label>Program</label>
+                @Html.DropDownList("programName",
+                    (ViewBag.ProgramName as SelectList),
+                    "Select Program",
+                    new { @class = "form-control", onchange = "this.form.submit();" })
+            </div>
+
+            <div class="col-md-3">
+                <label>Semester</label>
+                @Html.DropDownList("Semester",
+                    (ViewBag.Semester as SelectList),
+                    "Select Semester",
+                    new { @class = "form-control", onchange = "this.form.submit();" })
+            </div>
+
+            <div class="col-md-3">
+                <label>Batch</label>
+                @Html.DropDownList("Batch",
+                    (ViewBag.Batch as SelectList),
+                    "Select Batch",
+                    new { @class = "form-control" })
+            </div>
+
+            <div class="text-center mt-3">
+            </div>
+
+        </div>
+    </form>
+</div>
+
+<h5 id="filterMessage" style="color:royalblue; text-align:center; margin-top:10px; margin-left:60px;">
+    <b>@ViewBag.FilterMessage</b>
+</h5>
+
+<div class="table-container">
+    <div class="custom-table">
+        <table id="tblMessDetails">
+            <thead>
+                <tr>
+                    <th>SNO</th>
+                    <th>App No</th>
+                    <th>Enroll No</th>
+                    <th>Student Name</th>
+                    <th>Gender</th>
+                    <th>Program</th>
+                    <th>Semester</th>
+                    <th>Batch</th>
+                    <th>Allocation Date</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{
+                    int sno = 1;
+                }
+
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@sno</td>
+                            <td>@item.AppNo</td>
+                            <td>
+                                <a href="@Url.Action("messfeedetails", "FeeMgtDashBoard", new
+                                    {
+                                        enrolNo = item.Enrolno,
+                                        university = ViewBag.SelectedUniversity,
+                                        routeName = ViewBag.Selectedprogram,
+                                        boardingPoint = ViewBag.Selectedsemester,
+                                        period = ViewBag.Selectedbatch
+                                    })"
+                                   class="btn btn-sm btn-link">
+                                    @item.Enrolno
+                                </a>
+                            <td>@item.StudentName</td>
+                            <td>@item.Gender</td>
+                            <td>@item.Program</td>
+                            <td>@item.Semester</td>
+                            <td>@item.Batch</td>
+                            <td>@item.AllocationDate</td>
+                            <td>₹ @item.Amount</td>
+                        </tr>
+                        sno++;
+                    }
+
+                }
+                else
+                {
+                    <tr class="empty-row">
+                        <td colspan="7">No records found for the selected filters.</td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="6"><span class="total-label">Total Amount Collected</span></td>
+                    <td colspan="4">
+                        <div class="total-wrap">
+                            <span class="total-amount">₹ @ViewBag.TotalAmount</span>
+                            <span class="total-pill">Total</span>
+                        </div>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
+@section Scripts{
+
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.4.1/css/buttons.dataTables.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/dataTables.buttons.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.html5.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+
+
+    <script>
+        $(document).ready(function () {
+            $('#tblMessDetails').DataTable({
+
+                pageLength: 25,
+                searching: true,
+                paging: true,
+                ordering: true,
+                pagingType: "simple_numbers"
+            });
+        });
+
+        $(document).ready(function () {
+
+            if ($.fn.DataTable.isDataTable('#tblMessDetails')) {
+                $('#tblMessDetails').DataTable().destroy();
+            }
+
+            $('#tblMessDetails').DataTable({
+                pageLength: 25,
+                searching: true,
+                paging: true,
+                ordering: true,
+                pagingType: "simple_numbers",
+
+                dom: 'Bfrtip',
+
+                buttons: [
+                    {
+                        extend: 'excelHtml5',
+                        text: '<i class="fa fa-file-excel"></i> Excel',
+                        className: 'btn btn-success'
+                    },
+                    {
+                        extend: 'pdfHtml5',
+                        text: '<i class="fa fa-file-pdf"></i> PDF',
+                        className: 'btn btn-danger'
+                    },
+                    {
+                        text: '<i class="fa fa-sync"></i>',
+                        className: 'btn btn-secondary',
+                        action: function () {
+                            location.reload();
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+}

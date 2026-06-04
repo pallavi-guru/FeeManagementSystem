@@ -1,0 +1,449 @@
+﻿@{
+    ViewBag.Title = "Student Details";
+}
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .header-title {
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        margin: 20px 0;
+    }
+
+    .card {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+        overflow: hidden;
+    }
+
+    .card-header {
+        background: #5bc0de;
+        color: white;
+        padding: 12px 20px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .table th {
+        background: #f1f1f1;
+    }
+
+    .btn-back {
+        float: right;
+        margin: 10px;
+    }
+
+    .semester-box {
+        margin-top: 15px;
+    }
+</style>
+
+<div class="container">
+
+
+    <div class="header-title">
+        Student Details
+        @*<a href="@Url.Action("Back","FeeMgtDashboard")" class="btn btn-success btn-back">
+                ← Back
+            </a>*@
+        <a href="javascript:void(0);" onclick="goBack()" class="btn btn-success btn-back">
+            ← Back
+        </a>
+    </div>
+
+    @if (ViewBag.Studentdetails != null)
+    {
+        var s = ViewBag.Studentdetails;
+
+        <!-- STUDENT INFO -->
+        <div class="card">
+            <div class="card-header">Student Information</div>
+            <div class="table-responsive">
+                <table class="table table-bordered mt-3">
+                    <tr>
+                        <th>AppNo</th>
+                        <th>EnrollmentNo</th>
+                        <th>Name</th>
+                        <th>Gender</th>
+                        <th>Email</th>
+                        <th>Mobile</th>
+                        <th>Program</th>
+                        <th>Batch</th>
+                        <th>Semester</th>
+                    </tr>
+                    <tr>
+                        <td>@s.AppNo</td>
+                        <td>@s.EnrollmentNo</td>
+                        <td>@s.Name</td>
+                        <td>@s.Gender</td>
+                        <td>@s.Email</td>
+                        <td>@s.Mobile</td>
+                        <td>@s.ProgramName</td>
+                        <td>@s.Batch</td>
+                        <td>@s.Semester</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- FEE DETAILS -->
+        <div class="card">
+            <div class="card-header">
+                Fee Details
+                <button type="button" id="exportExcel" class="btn btn-success pull-right">
+                    Download Excel
+                </button>
+            </div>
+
+            <div class="panel-heading" style="cursor:pointer; padding:10px; background:#eee; margin-top:10px;">
+                <h4>Semester 1</h4>
+            </div>
+            <div class="panel-body" style="display:none;">
+                @if (ViewBag.Semester1 != null && ((IEnumerable<dynamic>)ViewBag.Semester1).Any())
+                {
+                    var sem1 = (IEnumerable<dynamic>)ViewBag.Semester1;
+
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Fee Particular</th>
+                            <th>Amount Paid</th>
+                            <th>Transaction Date</th>
+                            <th>Receipt</th>
+                        </tr>
+
+
+
+                        @foreach (var item in sem1)
+                        {
+                            <tr>
+                                <td>@item.FeeParticular</td>
+                                <td>₹ @item.Amount</td>
+                                <td>@(((DateTime)item.TransactionDate).ToString("dd-MM-yyyy"))</td>
+                                <td>
+                                    <a href="@Url.Action("FeeReceipt", "Account",
+                                new {
+                                    enrolNo = item.EnrollmentNo,
+                                    transactionDate = item.TransactionDate
+                                })"
+                                       target="_blank">
+                                        View Receipt
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                        <tr>
+                            <td>Scholarship(@ViewBag.Scholership1reason)</td>
+                            <td>₹ @ViewBag.sem1scholarship</td>
+
+                        </tr>
+                        <tr>
+                            <td><b>Total Paid </b></td>
+                            <td colspan="2">₹ @ViewBag.Semester1Total</td>
+                        </tr>
+
+                    </table>
+                }
+                else
+                {
+                    <div class="alert alert-danger text-center">
+                        <h5>No Detail Found</h5>
+                    </div>
+                }
+            </div>
+
+
+            <div class="panel-heading" style="cursor:pointer; padding:10px; background:#eee; margin-top:10px;">
+                <h4>Semester 2</h4>
+            </div>
+            <div class="panel-body" style="display:none;">
+                @if (ViewBag.Semester2 != null && ((IEnumerable<dynamic>)ViewBag.Semester2).Any())
+                {
+                    var sem2 = (IEnumerable<dynamic>)ViewBag.Semester2;
+
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Fee Particular</th>
+                            <th>Amount Paid</th>
+                            <th>Transaction Date</th>
+                            <th>Receipt</th>
+                        </tr>
+
+                        @foreach (var item in sem2)
+                        {
+                            <tr>
+                                <td>@item.FeeParticular</td>
+                                <td>₹ @item.Amount</td>
+                                <td>@(((DateTime)item.TransactionDate).ToString("dd-MM-yyyy"))</td>
+                                <td>
+                                    <a href="@Url.Action("FeeReceipt", "Account",
+                                new {
+                                    enrolNo = item.EnrollmentNo,
+                                    transactionDate = item.TransactionDate
+                                })"
+                                       target="_blank">
+                                        View Receipt
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                        <tr>
+                            <td>Scholarship(@ViewBag.Scholership2reason)</td>
+                            <td>₹ @ViewBag.sem2scholarship</td>
+
+                        </tr>
+                        <tr>
+                            <td><b>Total Paid</b></td>
+                            <td colspan="2">₹ @ViewBag.Semester2Total</td>
+                        </tr>
+                    </table>
+                }
+                else
+                {
+                    <div class="alert alert-danger text-center">
+                        <h3> No Detail Found</h3>
+                    </div>
+                }
+            </div>
+
+            <!-- SEMESTER 3 -->
+            <div class="panel-heading" style="cursor:pointer; padding:10px; background:#eee; margin-top:10px;">
+                <h4>Semester 3</h4>
+            </div>
+            <div class="panel-body" style="display:none;">
+                @if (ViewBag.Semester3 != null && ((IEnumerable<dynamic>)ViewBag.Semester3).Any())
+                {
+                    var sem3 = (IEnumerable<dynamic>)ViewBag.Semester3;
+
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Fee Particular</th>
+                            <th>Amount Paid</th>
+                            <th>Transaction Date</th>
+                            <th>Receipt</th>
+                        </tr>
+
+                        @foreach (var item in sem3)
+                        {
+                            <tr>
+                                <td>@item.FeeParticular</td>
+                                <td>₹ @item.Amount</td>
+                                <td>@(((DateTime)item.TransactionDate).ToString("dd-MM-yyyy"))</td>
+                                <td>
+                                    <a href="@Url.Action("FeeReceipt", "Account",
+                                new {
+                                    enrolNo = item.EnrollmentNo,
+                                    transactionDate = item.TransactionDate
+                                })"
+                                       target="_blank">
+                                        View Receipt
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                        <tr>
+                            <td>Scholarship(@ViewBag.Scholership3reason)</td>
+                            <td>₹ @ViewBag.sem3scholarship</td>
+
+                        </tr>
+                        <tr>
+                            <td><b>Total Paid </b></td>
+                            <td colspan="2">₹ @ViewBag.Semester3Total</td>
+                        </tr>
+                    </table>
+                }
+                else
+                {
+                    <div class="alert alert-danger text-center">
+                        No Detail Found
+                    </div>
+                }
+            </div>
+
+            <div class="panel-heading" style="cursor:pointer; padding:10px; background:#eee; margin-top:10px;">
+                <h4>Semester 4</h4>
+            </div>
+            <div class="panel-body" style="display:none;">
+                @if (ViewBag.Semester4 != null && ((IEnumerable<dynamic>)ViewBag.Semester4).Any())
+                {
+                    var sem3 = (IEnumerable<dynamic>)ViewBag.Semester3;
+
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Fee Particular</th>
+                            <th>Amount Paid</th>
+                            <th>Transaction Date</th>
+                            <th>Receipt</th>
+                        </tr>
+
+                        @foreach (var item in sem3)
+                        {
+                            <tr>
+                                <td>@item.FeeParticular</td>
+                                <td>₹ @item.Amount</td>
+                                <td>@(((DateTime)item.TransactionDate).ToString("dd-MM-yyyy"))</td>
+                                <td>
+                                    <a href="@Url.Action("FeeReceipt", "Account",
+                                new {
+                                    enrolNo = item.EnrollmentNo,
+                                    transactionDate = item.TransactionDate
+                                })"
+                                       target="_blank">
+                                        View Receipt
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                        <tr>
+                            <td>Scholarship(@ViewBag.Scholership3reason)</td>
+                            <td>₹ @ViewBag.sem4scholarship</td>
+
+                        </tr>
+                        <tr>
+                            <td><b>Total Paid </b></td>
+                            <td colspan="2">₹ @ViewBag.Semester3Total</td>
+                        </tr>
+                    </table>
+                }
+                else
+                {
+                    <div class="alert alert-danger text-center">
+                        No Detail Found
+                    </div>
+                }
+            </div>
+
+        </div>
+    }
+    else
+    {
+        <h5>No Detail Found</h5>
+    }
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+    $(document).ready(function () {
+
+        $(".panel-heading").click(function () {
+
+            var currentPanel = $(this).next(".panel-body");
+
+            $(".panel-body").not(currentPanel).slideUp();
+
+            currentPanel.slideToggle();
+        });
+
+    });
+</script>
+<script>
+    function goBack() {
+        window.history.back();
+    }
+
+$(document).on("click", "#exportExcel", function () {
+
+    var wb = XLSX.utils.book_new();
+    var ws = XLSX.utils.aoa_to_sheet([]);
+
+    XLSX.utils.sheet_add_aoa(ws, [["Student Detail"]], { origin: "A1" });
+    XLSX.utils.sheet_add_aoa(ws, [["Semester-I"]], { origin: "M1" });
+    XLSX.utils.sheet_add_aoa(ws, [["Semester-II"]], { origin: "V1" });
+    XLSX.utils.sheet_add_aoa(ws, [["Semester-III"]], { origin: "AE1" });
+
+    ws["!merges"] = [
+        { s: { r: 0, c: 0 }, e: { r: 0, c: 11 } },
+        { s: { r: 0, c: 12 }, e: { r: 0, c: 20 } },
+        { s: { r: 0, c: 21 }, e: { r: 0, c: 29 } },
+        { s: { r: 0, c: 30 }, e: { r: 0, c: 38 } }
+    ];
+
+    XLSX.utils.sheet_add_aoa(ws, [[
+        "Appno", "Enrollment No", "Name", "Gender", "Email",
+        "Mobile", "DOB", "Program", "Batch", "Semester",
+        "Father Name", "Mother Name"
+    ]], { origin: "A2" });
+
+    var feeHeader = [[
+        "Admission Fee", "Caution Deposit", "Security Deposit",
+        "Semester Fee", "Hostel Fee", "Mess Fee",
+        "Transport Fee", "Exam Fee", "Scholarship"
+    ]];
+
+    XLSX.utils.sheet_add_aoa(ws, feeHeader, { origin: "M2" });
+    XLSX.utils.sheet_add_aoa(ws, feeHeader, { origin: "V2" });
+    XLSX.utils.sheet_add_aoa(ws, feeHeader, { origin: "AE2" });
+
+    var student = @Html.Raw(Json.Encode(ViewBag.Studentdetails));
+
+    XLSX.utils.sheet_add_aoa(ws, [[
+        student.AppNo,
+        student.EnrollmentNo,
+        student.Name,
+        student.Gender,
+        student.Email,
+        student.Mobile,
+        student.DOB,
+        student.ProgramName,
+        student.Batch,
+        student.Semester,
+        student.FatherName,
+        student.Mothername
+    ]], { origin: "A3" });
+
+    function buildRow(semesterData, semFee, scholarship) {
+
+        var feeOrder = [
+            "Admission Fee", "Caution Deposit", "Security Deposit",
+            "Semester Fee", "Hostel Fee", "Mess Fee",
+            "Transport Fee", "Exam Fee", "Scholarship"
+        ];
+
+        var row = new Array(feeOrder.length).fill("");
+
+        if (semesterData) {
+            semesterData.forEach(function (item) {
+                var index = feeOrder.indexOf(item.FeeParticular);
+                if (index !== -1) {
+                    row[index] = item.Amount ? "₹ " + item.Amount : "";
+                }
+            });
+        }
+
+        row[3] = semFee ? "₹ " + semFee : "";
+        row[8] = scholarship ? "₹ " + scholarship : "";
+
+        return row;
+    }
+
+    var sem1 = @Html.Raw(Json.Encode(ViewBag.Semester1));
+    var sem2 = @Html.Raw(Json.Encode(ViewBag.Semester2));
+    var sem3 = @Html.Raw(Json.Encode(ViewBag.Semester3));
+
+    var sem1fee = @Html.Raw(Json.Encode(ViewBag.semsterfee1));
+    var sem2fee = @Html.Raw(Json.Encode(ViewBag.semsterfee2));
+    var sem3fee = @Html.Raw(Json.Encode(ViewBag.semsterfee3));
+
+    var sch1 = @Html.Raw(Json.Encode(ViewBag.scholarship1));
+    var sch2 = @Html.Raw(Json.Encode(ViewBag.scholarship2));
+    var sch3 = @Html.Raw(Json.Encode(ViewBag.scholarship3));
+
+    XLSX.utils.sheet_add_aoa(ws, [buildRow(sem1, sem1fee, sch1)], { origin: "M3" });
+    XLSX.utils.sheet_add_aoa(ws, [buildRow(sem2, sem2fee, sch2)], { origin: "V3" });
+    XLSX.utils.sheet_add_aoa(ws, [buildRow(sem3, sem3fee, sch3)], { origin: "AE3" });
+
+    XLSX.utils.book_append_sheet(wb, ws, "Report");
+
+    XLSX.writeFile(wb, "Student_Fee_Report.xlsx");
+});
+</script>
+

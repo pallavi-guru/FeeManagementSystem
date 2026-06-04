@@ -1,0 +1,426 @@
+﻿@model IEnumerable<FeeManagementSystem.Models.MessSummaryVM>
+
+@{
+    ViewBag.Title = "Mess  Daily Summary Report";
+    Layout = "~/Views/Shared/ReportLayout.cshtml";
+    Layout = "~/Views/Shared/messLayout.cshtml";
+    string fromDate = ViewBag.FromDate != null ? Convert.ToDateTime(ViewBag.FromDate).ToString("yyyy-MM-dd") : "";
+    string toDate = ViewBag.ToDate != null ? Convert.ToDateTime(ViewBag.ToDate).ToString("yyyy-MM-dd") : "";
+    DateTime? selectedDate = ViewBag.SelectedDate as DateTime?;
+    var detailData = ViewBag.DetailData as List<FeeManagementSystem.Models.messreport>;
+
+    bool isSearched = !string.IsNullOrEmpty(fromDate) || !string.IsNullOrEmpty(toDate);
+
+    int totalStudents = detailData != null ? detailData.Count : 0;
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+<link href="https://cdn.datatables.net/buttons/2.4.2/css/buttons.dataTables.min.css" rel="stylesheet">
+
+<style>
+
+    .filter-container {
+        background: #f5f5f5;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        max-width: 10000px;
+    }
+
+    .filter-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .filter-group {
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+    }
+
+        .filter-group input,
+        .filter-group select {
+            padding: 6px;
+            min-width: 150px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+    .filter-btn {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+        padding: 6px;
+        min-width: 150px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        background: linear-gradient(135deg,#4b6cb7,#182848);
+        color: white;
+        cursor: pointer;
+    }
+
+        .filter-btn button {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            background: linear-gradient(135deg,#4b6cb7,#182848);
+            color: white;
+            cursor: pointer;
+        }
+
+    .filters-btn {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+        padding: 6px;
+        min-width: 0.5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        background: linear-gradient(135deg,#4b6cb7,#182848);
+        color: white;
+        cursor: pointer;
+    }
+
+    .custom-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .custom-table th,
+        .custom-table td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+
+    .report-title {
+        text-align: center;
+        color: black;
+        padding-top: 10px;
+    }
+
+    .table-container {
+        max-height: 500px;
+        overflow-y: auto;
+    }
+
+    #tblMessDetails thead th {
+        position: sticky;
+        top: 0;
+        background: #2f4f87;
+        color: white;
+        z-index: 10;
+    }
+
+    .custom-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .custom-table th,
+        .custom-table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+</style>
+
+
+
+<div class="container mt-4">
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success text-center">
+            @TempData["Success"]
+        </div>
+    }
+
+
+    <form method="get" class="row g-3 mt-3 mb-4">
+        <div class="col-md-3">
+            <label>From Date</label>
+            <input type="date" name="fromDate" value="@fromDate" class="form-control">
+        </div>
+
+        <div class="col-md-3">
+            <label>To Date</label>
+            <input type="date" name="toDate" value="@toDate" class="form-control">
+        </div>
+
+        <div class="col-md-3">
+            <label>Mess Type</label>
+            <select name="messType" class="form-control">
+                <option value="">All</option>
+                <option value="1" @(ViewBag.MessType == 1 ? "selected" : "")>Mess 1</option>
+                <option value="2" @(ViewBag.MessType == 2 ? "selected" : "")>Mess 2</option>
+            </select>
+        </div>
+
+        <div class="col-md-2 align-self-end">
+            <button class="filter-btn btn-primary">Get Report</button>
+        </div>
+
+        <div class="col-md-1 align-self-end" style=" text-align:center; ">
+            <a href="@Url.Action("MessReport")" class="filters-btn btn-primary">Reset</a>
+        </div>
+    </form>
+
+    <!-- SUMMARY TABLE -->
+    @if (Model != null && Model.Any())
+    {
+        <table id="tblMessDetails" class="table table-bordered text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Date</th>
+                    <th>Breakfast</th>
+                    <th>Lunch</th>
+                    <th>Snacks</th>
+                    <th>Dinner</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>
+                            <a href="@Url.Action("MessReport","FeeMgtDashboard",
+                            new {
+                                fromDate = fromDate,
+                                toDate = toDate,
+                                messType = ViewBag.MessType,
+                                date = (selectedDate != null && selectedDate.Value.Date == item.MealDate.Date)
+                                       ? (DateTime?)null
+                                       : item.MealDate
+                            })">
+                                @item.MealDate.ToString("dd MMM yyyy")
+                            </a>
+                        </td>
+
+                        <td>@item.BreakfastCount</td>
+                        <td>@item.LunchCount</td>
+                        <td>@item.SnacksCount</td>
+                        <td>@item.DinnerCount</td>
+                    </tr>
+
+                    <!-- DETAIL ROW -->
+                    if (isSearched && selectedDate != null && selectedDate.Value.Date == item.MealDate.Date)
+                    {
+                        <tr>
+                            <td colspan="5">
+
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+
+                                    <h5 class="text-success">
+                                        Mess Details of @item.MealDate.ToString("dd MMM yyyy")
+                                    </h5>
+
+                                    <!-- STUDENT COUNT CARD -->
+                                    <div class="filter-btn">
+                                        <div class="card-body p-2 px-3">
+                                            <strong>Total Students: @totalStudents</strong>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <!-- BUTTONS -->
+                                <div class="mb-2">
+                                    <button class="btn btn-secondary btn-sm" onclick="copyTable(this)">Copy</button>
+                                    <button class="btn btn-success btn-sm" onclick="exportExcel(this)">Excel</button>
+                                    <button class="btn btn-primary btn-sm" onclick="printTable(this)">Print</button>
+                                    <button class="btn btn-warning btn-sm" onclick="downloadCSV(this)">Download</button>
+                                </div>
+                                <div class="row mb-3">
+
+                                    <div class="col-md-4">
+
+                                        <input type="text"
+                                               class="form-control searchInput"
+                                               placeholder="Search student..." />
+
+                                    </div>
+
+                                </div>
+
+                                <!-- DETAIL TABLE -->
+                                <table class="detailTable table table-bordered text-center">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th>Sno</th>
+                                            <th>Enrollment</th>
+                                            <th>Name</th>
+                                            <th>Breakfast</th>
+                                            <th>Lunch</th>
+                                            <th>Snacks</th>
+                                            <th>Dinner</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody>
+                                        @{
+                                            int sno = 1;
+                                        }
+
+                                        @if (detailData != null)
+                                        {
+                                            foreach (var d in detailData)
+                                            {
+                                                <tr>
+                                                    <td>@sno</td>
+                                                    <td>@d.EnrollmentNo</td>
+                                                    <td>@d.Name</td>
+                                                    <td>@(d.Breakfast == true ? "✔" : "❌")</td>
+                                                    <td>@(d.Lunch == true ? "✔" : "❌")</td>
+                                                    <td>@(d.Snacks == true ? "✔" : "❌")</td>
+                                                    <td>@(d.Dinner == true ? "✔" : "❌")</td>
+                                                </tr>
+                                                sno++;
+                                            }
+                                        }
+                                    </tbody>
+                                </table>
+
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    }
+
+    <!-- FORM -->
+    @if (isSearched)
+    {
+
+        <hr />
+
+
+
+
+
+
+        <!-- SCRIPTS (ORDER IS VERY IMPORTANT) -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+        <script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+        <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
+        <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.print.min.js"></script>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+        <script>
+            function getTable(button) {
+                return button.closest('td').querySelector('.detailTable');
+            }
+
+            // ✅ COPY
+            function copyTable(btn) {
+                var table = getTable(btn);
+                var text = table.innerText;
+                navigator.clipboard.writeText(text);
+                alert("Copied!");
+            }
+
+            // ✅ PRINT
+            function printTable(btn) {
+                var table = getTable(btn).outerHTML;
+                var win = window.open('', '', 'width=900,height=600');
+                win.document.write('<html><head><title>Print</title></head><body>');
+                win.document.write(table);
+                win.document.write('</body></html>');
+                win.document.close();
+                win.print();
+            }
+
+            // ✅ EXCEL DOWNLOAD
+            function exportExcel(btn) {
+                var table = getTable(btn).outerHTML;
+                var url = 'data:application/vnd.ms-excel,' + encodeURIComponent(table);
+                var a = document.createElement('a');
+                a.href = url;
+                a.download = 'MessReport.xls';
+                a.click();
+            }
+
+            // ✅ CSV DOWNLOAD
+            function downloadCSV(btn) {
+                var table = getTable(btn);
+                var rows = table.querySelectorAll("tr");
+                var csv = [];
+
+                rows.forEach(row => {
+                    var cols = row.querySelectorAll("td, th");
+                    var rowData = [];
+                    cols.forEach(col => rowData.push(col.innerText));
+                    csv.push(rowData.join(","));
+                });
+
+                var blob = new Blob([csv.join("\n")], { type: 'text/csv' });
+                var a = document.createElement('a');
+                a.href = URL.createObjectURL(blob);
+                a.download = 'MessReport.csv';
+                a.click();
+            }
+            // SEARCH FUNCTION
+            document.addEventListener("DOMContentLoaded", function () {
+
+                var searchInputs = document.querySelectorAll(".searchInput");
+
+                searchInputs.forEach(function (input) {
+
+                    input.addEventListener("keyup", function () {
+
+                        var value = this.value.toLowerCase();
+
+                        var table = this.closest("td")
+                            .querySelector(".detailTable");
+
+                        var rows = table.querySelectorAll("tbody tr");
+
+                        rows.forEach(function (row) {
+
+                            row.style.display =
+                                row.innerText.toLowerCase()
+                                    .includes(value)
+
+                                    ? ""
+
+                                    : "none";
+                        });
+
+                    });
+
+                });
+
+            });
+        </script>
+    }
+
+</div>
+
+
+
+
+
+

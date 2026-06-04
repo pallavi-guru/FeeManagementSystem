@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="collegeModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="MessChangeRequest">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="EnrollmentNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="NewMess" Type="Int32" />
+    <Property Name="Reason" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="RequestDate" Type="DateTime" Precision="3" />
+    <Property Name="Status" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ApprovedBy" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="ApprovedDate" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="messreport">
+    <Key>
+      <PropertyRef Name="EnrollmentNo" />
+      <PropertyRef Name="MealDate" />
+    </Key>
+    <Property Name="EnrollmentNo" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Name" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="MealDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Breakfast" Type="Boolean" />
+    <Property Name="Lunch" Type="Boolean" />
+    <Property Name="Dinner" Type="Boolean" />
+    <Property Name="Snacks" Type="Boolean" />
+    <Property Name="MessType" Type="Int32" />
+    <Property Name="Semester" Type="Int32" />
+  </EntityType>
+  <EntityContainer Name="collegeEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="MessChangeRequests" EntityType="Self.MessChangeRequest" />
+    <EntitySet Name="messreports" EntityType="Self.messreport" />
+  </EntityContainer>
+</Schema>

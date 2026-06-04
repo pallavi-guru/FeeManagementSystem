@@ -1,0 +1,68 @@
+﻿@model IEnumerable<FeeManagementSystem.Models.tblCBPTransportFeeCollection>
+
+@{
+    ViewBag.Title = "Student Details";
+}
+
+<h2 style=" text-align:center">Students Details</h2>
+
+
+
+<h5><b>Period :</b> @ViewBag.SelectedPeriod</h5>
+<h5><b>University :</b> @ViewBag.SelectedUniversity</h5>
+<h5><b>Route Name :</b> @ViewBag.SelectedRoute</h5>
+<div class="d-flex justify-content-between align-items-center mb-3">
+
+    <h5 class="mb-0">
+        <b>Period :</b> @ViewBag.SelectedBoarding
+    </h5>
+
+    <a href="@Url.Action("TransportFee", "FeeMgtDashBoard", new
+{
+    University = ViewBag.SelectedUniversity,
+    RouteName = ViewBag.SelectedRoute,
+    Period = ViewBag.SelectedPeriod
+})"
+       class="btn btn-secondary">
+        Back
+    </a>
+
+</div>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>S.No</th>
+            <th>Enrollment No</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @{
+            int sno = 1;
+        }
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@sno</td>
+                <td>
+                    <a href="@Url.Action("StdDetail", "FeeMgtDashBoard", new
+                        {
+                            enrolNo = item.Enrolno,
+                            university = ViewBag.SelectedUniversity,
+                            routeName = ViewBag.SelectedRoute,
+                            boardingPoint = ViewBag.SelectedBoarding,
+                            period = ViewBag.SelectedPeriod
+                        })"
+                       class="btn btn-sm btn-link">
+                        @item.Enrolno
+                    </a>
+                </td>
+            </tr>
+
+            sno++;
+        }
+    </tbody>
+</table>
+
